@@ -6,6 +6,10 @@ interface Props {
   polls: PollsFile;
 }
 
+function fmtPct(v: number | undefined): string {
+  return v !== undefined ? `${v}%` : "—";
+}
+
 export function AuditLog({ predictions, polls }: Props) {
   const { provenance, parameters, limitations } = predictions;
 
@@ -37,7 +41,7 @@ export function AuditLog({ predictions, polls }: Props) {
           </div>
         </div>
         <div>
-          <div className="text-xs text-stone-500">Swing Method &amp; Half-Life</div>
+          <div className="text-xs text-stone-500">Model Method &amp; Half-Life</div>
           <div className="mt-1 font-mono text-xs text-stone-900">
             {parameters.swing_method} · {parameters.half_life_days}d half-life · {parameters.lookback_days}d window
           </div>
@@ -93,7 +97,7 @@ export function AuditLog({ predictions, polls }: Props) {
       <div className="rounded-xl border border-stone-200 bg-white overflow-x-auto">
         <div className="border-b border-stone-200 bg-stone-50 px-4 py-3">
           <h3 className="text-xs font-semibold uppercase tracking-wider text-stone-600">
-            Verified Poll Citations ({polls.polls.length})
+            Verified Poll Citations ({polls.polls.length} unique releases)
           </h3>
         </div>
         <table className="w-full text-left text-xs border-collapse">
@@ -102,6 +106,10 @@ export function AuditLog({ predictions, polls }: Props) {
               <th className="px-4 py-2.5">Fieldwork</th>
               <th className="px-4 py-2.5">Pollster</th>
               <th className="px-4 py-2.5 text-right">Sample</th>
+              <th className="px-4 py-2.5 text-right">ALP</th>
+              <th className="px-4 py-2.5 text-right">L/NP</th>
+              <th className="px-4 py-2.5 text-right">ONP</th>
+              <th className="px-4 py-2.5 text-right">GRN</th>
               <th className="px-4 py-2.5 text-right">ALP 2PP</th>
               <th className="px-4 py-2.5 text-right">L/NP 2PP</th>
               <th className="px-4 py-2.5">Original Citation</th>
@@ -117,6 +125,10 @@ export function AuditLog({ predictions, polls }: Props) {
                 </td>
                 <td className="px-4 py-2 font-medium text-stone-900">{p.pollster}</td>
                 <td className="px-4 py-2 text-right tabular-nums text-stone-700">{p.sample_size.toLocaleString()}</td>
+                <td className="px-4 py-2 text-right tabular-nums text-stone-700">{fmtPct(p.primary.ALP)}</td>
+                <td className="px-4 py-2 text-right tabular-nums text-stone-700">{fmtPct(p.primary.COALITION)}</td>
+                <td className="px-4 py-2 text-right tabular-nums text-orange-700 font-medium">{fmtPct(p.primary.ONP)}</td>
+                <td className="px-4 py-2 text-right tabular-nums text-green-700">{fmtPct(p.primary.GRN)}</td>
                 <td className="px-4 py-2 text-right tabular-nums text-red-700 font-medium">{p.tpp_alp}%</td>
                 <td className="px-4 py-2 text-right tabular-nums text-blue-700 font-medium">{p.tpp_coalition}%</td>
                 <td className="px-4 py-2 max-w-xs truncate">

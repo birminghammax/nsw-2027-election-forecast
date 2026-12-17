@@ -3,14 +3,32 @@ import { BLOC_META, PARTY_META, formatSignedPct } from "@/lib/parties";
 import type { Bloc, Party, Predictions } from "@/lib/schema";
 
 const BLOC_ORDER: Bloc[] = ["ALP", "COALITION", "OTHERS"];
+const STACK_ORDER: Party[] = ["ALP", "LIB", "NAT", "ONP", "IND", "GRN", "SFF", "OTH"];
 
 export function SeatSummary({ predictions }: { predictions: Predictions }) {
-  const { total_seats, majority_threshold, bloc_totals, bloc_ranges, majority, aggregate, swing, seat_totals } =
-    predictions;
+  const {
+    total_seats,
+    majority_threshold,
+    bloc_totals,
+    bloc_ranges,
+    majority,
+    aggregate,
+    primary_aggregate,
+    swing,
+    seat_totals,
+  } = predictions;
 
   const partyBreakdown = (Object.entries(seat_totals) as [Party, number][])
     .filter(([, count]) => count > 0)
     .sort((a, b) => b[1] - a[1]);
+
+  const primaryCards: { party: Party; label: string; pct: number }[] = [
+    { party: "ALP", label: "Labor (ALP)", pct: primary_aggregate.alp_pct },
+    { party: "COALITION", label: "Coalition (L/NP)", pct: primary_aggregate.coalition_pct },
+    { party: "ONP", label: "One Nation (ONP)", pct: primary_aggregate.onp_pct },
+    { party: "GRN", label: "Greens (GRN)", pct: primary_aggregate.grn_pct },
+    { party: "OTH", label: "Ind. & Other", pct: primary_aggregate.oth_pct },
+  ];
 
   return (
     <section id="seats" className="space-y-6">
@@ -34,7 +52,38 @@ export function SeatSummary({ predictions }: { predictions: Predictions }) {
         </div>
       </div>
 
-      {/* Stacked majority bar */}
+      {/* Weighted Primary Vote Aggregate */}
+      <div className="rounded-xl border border-stone-200 bg-white p-4 space-y-2.5">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <span className="text-xs font-semibold uppercase tracking-wider text-stone-500">
+            Weighted Primary Vote Aggregate ({primary_aggregate.n_polls} polls, 180-day window)
+          </span>
+          <span className="text-xs text-stone-500 tabular-nums">
+            Total:{" "}
+            {(
+              primary_aggregate.alp_pct +
+              primary_aggregate.coalition_pct +
+              primary_aggregate.onp_pct +
+              primary_aggregate.grn_pct +
+              primary_aggregate.oth_pct
+            ).toFixed(1)}
+            %
+          </span>
+        </div>
+        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+          {primaryCards.map(({ party, label, pct }) => (
+            <div key={party} className="rounded-lg border border-stone-200 bg-stone-50 px-3 py-2">
+              <div className="flex items-center gap-1.5 text-xs text-stone-600">
+                <span className={`h-2.5 w-2.5 rounded-full shrink-0 ${PARTY_META[party].bar}`} />
+                <span className="truncate">{label}</span>
+              </div>
+              <div className="mt-0.5 text-lg font-bold tabular-nums text-stone-950">{pct.toFixed(1)}%</div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Stacked party-level majority bar */}
       <div className="rounded-xl border border-stone-200 bg-white p-5 space-y-4">
         <div className="relative pt-5">
           <div
@@ -46,19 +95,20 @@ export function SeatSummary({ predictions }: { predictions: Predictions }) {
               {majority_threshold} for majority
             </span>
           </div>
-          <div className="flex h-9 w-full overflow-hidden rounded-md bg-stone-100">
-            {BLOC_ORDER.map((bloc) => {
-              const seats = bloc_totals[bloc];
+          <div className="flex h-10 w-full overflow-hidden rounded-md bg-stone-100">
+            {STACK_ORDER.map((party) => {
+              const seats = seat_totals[party] ?? 0;
               if (seats <= 0) return null;
               const width = (seats / total_seats) * 100;
+              const textColor = party === "GRN" ? "text-green-950" : party === "NAT" ? "text-amber-100" : "text-white";
               return (
                 <div
-                  key={bloc}
+                  key={party}
                   style={{ width: `${width}%` }}
-                  className={`${BLOC_META[bloc].bar} flex items-center justify-center text-xs font-semibold text-white tabular-nums`}
-                  title={`${BLOC_META[bloc].label}: ${seats} seats`}
+                  className={`${PARTY_META[party].bar} ${textColor} flex items-center justify-center text-xs font-semibold tabular-nums`}
+                  title={`${PARTY_META[party].name} (${PARTY_META[party].short}): ${seats} seats`}
                 >
-                  {seats >= 6 ? seats : ""}
+                  {seats >= 4 ? `${PARTY_META[party].short} ${seats}` : seats >= 2 ? seats : ""}
                 </div>
               );
             })}

@@ -72,8 +72,23 @@ _DASH = re.compile(r"\s*[\u2010-\u2015\-]\s*")
 _SINGLE_DATE = re.compile(r"(\d{1,2})\s+([A-Za-z]+)\.?\s+(\d{4})")
 _RANGE_DATE = re.compile(
     r"(\d{1,2})(?:\s+([A-Za-z]+)\.?)?(?:\s+(\d{4}))?\u2013(\d{1,2})\s+([A-Za-z]+)\.?\s+(\d{4})")
+_WAVE_NO_YEAR = re.compile(r"(\d{1,2})(?:\s+([A-Za-z]+)\.?)?\u2013(\d{1,2})\s+([A-Za-z]+)\.?")
 _PCT = re.compile(r"(\d{1,3}(?:\.\d+)?)\s*%?")
 _SAMPLE = re.compile(r"\d{1,3}(?:,\d{3})+|\d+")
+_URL_DATE_SLASH = re.compile(r"/(20\d{2})/(\d{2})/(\d{2})/")
+_URL_DATE_COMPACT = re.compile(r"-(20\d{2})(\d{2})(\d{2})-")
+_EXCLUDED_TABLE_HEADINGS = (
+    "by gender",
+    "legislative council",
+    "preferred premier",
+    "leader",
+    "satisfaction",
+    "english",
+    "language",
+    "electorate",
+    "region",
+    "age",
+)
 
 
 def _month(token: str) -> int:
@@ -90,8 +105,27 @@ def _full_month_ok(token: str) -> bool:
 
 
 def parse_fieldwork(text: str) -> tuple[date, date]:
-    """Parse day-precision fieldwork dates. Month-only dates are rejected."""
+    """Parse day-precision fieldwork dates (including multi-wave ranges). Month-only dates are rejected."""
     t = _DASH.sub("\u2013", " ".join(text.split()))
+    if "," in t:
+        parts = [p.strip() for p in t.split(",") if p.strip()]
+        if len(parts) >= 2:
+            # Parse the last wave first to inherit its year for earlier waves that omit the year.
+            last_start, last_end = parse_fieldwork(parts[-1])
+            first_part = parts[0]
+            try:
+                first_start, _ = parse_fieldwork(first_part)
+            except ValueError:
+                if m := _WAVE_NO_YEAR.fullmatch(first_part):
+                    end_month = _month(m[4])
+                    start_month = _month(m[2]) if m[2] else end_month
+                    year = last_end.year
+                    first_start = date(year, start_month, int(m[1]))
+                    if first_start > last_end:
+                        first_start = date(year - 1, start_month, int(m[1]))
+                else:
+                    raise ValueError(f"fieldwork dates '{text}' are not day-precision")
+            return first_start, last_end
     if m := _SINGLE_DATE.fullmatch(t):
         d = date(int(m[3]), _month(m[2]), int(m[1]))
         return d, d
@@ -104,6 +138,29 @@ def parse_fieldwork(text: str) -> tuple[date, date]:
             start = date(start_year - 1, start_month, int(m[1]))
         return start, end
     raise ValueError(f"fieldwork dates '{text}' are not day-precision")
+
+
+def extract_publication_date(url: str) -> date | None:
+    """Extract an unambiguous article publication date from a non-archive citation URL."""
+    lower = url.lower()
+    if "archive.org" in lower or "archive.ph" in lower:
+        return None
+    for rx in (_URL_DATE_SLASH, _URL_DATE_COMPACT):
+        if m := rx.search(url):
+            try:
+                return date(int(m[1]), int(m[2]), int(m[3]))
+            except ValueError:
+                return None
+    return None
+
+
+def _is_statewide_la_table(table: Tag) -> bool:
+    """Return True if the wikitable is under a statewide Legislative Assembly section."""
+    heading = table.find_previous(["h2", "h3", "h4"])
+    if heading is None:
+        return True
+    title = clean_text(heading).lower()
+    return not any(excl in title for excl in _EXCLUDED_TABLE_HEADINGS)
 
 
 def parse_pct(text: str) -> float | None:
@@ -256,7 +313,10 @@ def parse_polls(html: str, source_id: str, first_seen_at: datetime) -> ScrapeRes
     accepted: list[Poll] = []
     rejected: list[dict[str, Any]] = []
     tables_used: list[int] = []
+    seen_releases: set[tuple[str, date, int]] = set()
     for t_idx, table in enumerate(soup.select("table.wikitable")):
+        if not _is_statewide_la_table(table):
+            continue
         rows, grid = build_grid(table)
         n_header = header_row_count(rows)
         layout = classify(grid, n_header) if n_header else None
@@ -289,7 +349,22 @@ def parse_polls(html: str, source_id: str, first_seen_at: datetime) -> ScrapeRes
                 reject(str(exc))
                 continue
 
-            primary = {p: v for p, c in layout.primary.items() if (v := parse_pct(text(c))) is not None}
+            # If IND and OTH share a single colspan cell, assign the combined figure to OTH only.
+            ind_col = layout.primary.get(Party.IND)
+            oth_col = layout.primary.get(Party.OTH)
+            merged_ind_oth = (
+                ind_col is not None
+                and oth_col is not None
+                and cells[ind_col] is not None
+                and cells[oth_col] is not None
+                and cells[ind_col].tag is cells[oth_col].tag
+            )
+            primary: dict[Party, float] = {}
+            for p, c in layout.primary.items():
+                if merged_ind_oth and p == Party.IND:
+                    continue
+                if (v := parse_pct(text(c))) is not None:
+                    primary[p] = v
             derived = False
             if Party.COALITION not in primary and Party.LIB in primary and Party.NAT in primary:
                 primary[Party.COALITION] = round(primary[Party.LIB] + primary[Party.NAT], 2)
@@ -305,12 +380,21 @@ def parse_polls(html: str, source_id: str, first_seen_at: datetime) -> ScrapeRes
                 reject("no original source citation on row")
                 continue
             pollster = text(layout.pollster_col)
+            release_key = (pollster_key(pollster), end, sample)
+            if release_key in seen_releases:
+                reject("duplicate poll release (alternate 2PP methodology or sub-row)")
+                continue
+            pub_date = extract_publication_date(urls[0])
+            if pub_date is not None and end > pub_date:
+                reject(f"fieldwork_end {end.isoformat()} is after publication_date {pub_date.isoformat()}")
+                continue
             try:
-                accepted.append(Poll(
+                poll = Poll(
                     poll_id=compute_poll_id(pollster, start, end, tpp_alp, tpp_coal),
                     pollster=pollster,
                     fieldwork_start=start,
                     fieldwork_end=end,
+                    publication_date=pub_date,
                     sample_size=sample,
                     primary=primary,
                     coalition_primary_derived=derived,
@@ -320,7 +404,9 @@ def parse_polls(html: str, source_id: str, first_seen_at: datetime) -> ScrapeRes
                     additional_source_urls=urls[1:],
                     aggregator=AggregatorRef(source_id=source_id, table_index=t_idx, row_index=r),
                     first_seen_at=first_seen_at,
-                ))
+                )
+                seen_releases.add(release_key)
+                accepted.append(poll)
             except ValidationError as exc:
                 reject("schema: " + "; ".join(e["msg"] for e in exc.errors()))
     return ScrapeResult(accepted, rejected, tables_used)
@@ -355,14 +441,17 @@ def load_snapshot(args: argparse.Namespace, sources: dict[str, Any]) -> tuple[by
 def merge(existing: PollsFile | None, scraped: list[Poll]) -> tuple[list[Poll], list[dict[str, Any]]]:
     known_ids = {p.poll_id for p in existing.polls} if existing else set()
     by_key = {(pollster_key(p.pollster), p.fieldwork_start, p.fieldwork_end): p for p in existing.polls} if existing else {}
+    by_release = {(pollster_key(p.pollster), p.fieldwork_end, p.sample_size): p for p in existing.polls} if existing else {}
     new: dict[str, Poll] = {}
     conflicts: list[dict[str, Any]] = []
     for p in scraped:
         if p.poll_id in known_ids or p.poll_id in new:
             continue
         key = (pollster_key(p.pollster), p.fieldwork_start, p.fieldwork_end)
-        if key in by_key:
-            conflicts.append({"existing_poll_id": by_key[key].poll_id, "scraped": p.model_dump(mode="json")})
+        rel = (pollster_key(p.pollster), p.fieldwork_end, p.sample_size)
+        if key in by_key or rel in by_release:
+            existing_poll = by_key.get(key) or by_release[rel]
+            conflicts.append({"existing_poll_id": existing_poll.poll_id, "scraped": p.model_dump(mode="json")})
             continue
         new[p.poll_id] = p
     return list(new.values()), conflicts
@@ -373,28 +462,42 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="parse and report, write nothing")
     parser.add_argument("--report", type=Path, help="write a JSON scrape report (accepted/rejected/conflicts)")
     parser.add_argument("--from-file", help="parse a saved MediaWiki API JSON response instead of fetching")
+    parser.add_argument("--rebuild", action="store_true", help="rebuild polls.json from the snapshot instead of merging")
     args = parser.parse_args(argv)
 
     sources = load_sources()
     cfg = get_source("polls.wikipedia", sources)
     data, meta, html, revid = load_snapshot(args, sources)
-    raw_path, digest = raw_target(data, RAW_DATASET, meta["retrieved_at"], "json")
-    source_id = f"wikipedia.rev{revid}.{digest[:12]}"
-    title = str(cfg.raw["page_title"])
-    record = SourceRecord(
-        source_id=source_id,
-        description=cfg.raw["description"] + " (MediaWiki API action=parse snapshot)",
-        publisher=cfg.raw["publisher"],
-        url=f"https://en.wikipedia.org/w/index.php?title={quote(title.replace(' ', '_'))}&oldid={revid}",
-        sha256=digest,
-        raw_path=repo_relative(raw_path),
-        revision_id=revid,
-        **meta,
+    existing_file = PollsFile.model_validate_json(POLLS_FILE.read_text(encoding="utf-8")) if (POLLS_FILE.exists() and not args.rebuild) else None
+    prior_sources = (
+        json.loads(POLLS_FILE.read_text(encoding="utf-8")).get("provenance", {}).get("sources", [])
+        if POLLS_FILE.exists()
+        else []
     )
+    raw_path, digest = raw_target(data, RAW_DATASET, meta["retrieved_at"], "json")
+    matched_prior = next((s for s in prior_sources if s.get("sha256") == digest), None)
+    reuse_existing_raw = matched_prior is not None and args.from_file is not None
+    if reuse_existing_raw:
+        record = SourceRecord.model_validate(matched_prior)
+        source_id = record.source_id
+        first_seen_at = record.retrieved_at
+    else:
+        source_id = f"wikipedia.rev{revid}.{digest[:12]}"
+        title = str(cfg.raw["page_title"])
+        record = SourceRecord(
+            source_id=source_id,
+            description=cfg.raw["description"] + " (MediaWiki API action=parse snapshot)",
+            publisher=cfg.raw["publisher"],
+            url=f"https://en.wikipedia.org/w/index.php?title={quote(title.replace(' ', '_'))}&oldid={revid}",
+            sha256=digest,
+            raw_path=repo_relative(raw_path),
+            revision_id=revid,
+            **meta,
+        )
+        first_seen_at = meta["retrieved_at"]
 
-    result = parse_polls(html, source_id, meta["retrieved_at"])
-    existing = PollsFile.model_validate_json(POLLS_FILE.read_text(encoding="utf-8")) if POLLS_FILE.exists() else None
-    new, conflicts = merge(existing, result.accepted)
+    result = parse_polls(html, source_id, first_seen_at)
+    new, conflicts = merge(existing_file, result.accepted)
 
     report = {
         "revision_id": revid, "snapshot_sha256": digest, "tables_used": result.tables_used,
@@ -418,9 +521,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         return EXIT_UPDATED
 
-    polls = sorted([*(existing.polls if existing else []), *new], key=lambda p: (p.fieldwork_end, p.poll_id))
+    polls = sorted([*(existing_file.polls if existing_file else []), *new], key=lambda p: (p.fieldwork_end, p.poll_id))
     referenced = {p.aggregator.source_id for p in polls}
-    prior = [s for s in (existing.provenance.sources if existing else []) if s.source_id in referenced]
+    prior = [s for s in (existing_file.provenance.sources if existing_file else []) if s.source_id in referenced and s.source_id != record.source_id]
     out = PollsFile(
         schema_version=SCHEMA_VERSION,
         polls=polls,
@@ -429,7 +532,8 @@ def main(argv: list[str] | None = None) -> int:
             git_commit=git_commit(), sources=[*prior, record],
         ),
     )
-    save_raw(data, RAW_DATASET, meta["retrieved_at"], "json")
+    if not reuse_existing_raw:
+        save_raw(data, RAW_DATASET, meta["retrieved_at"], "json")
     write_json_atomic(POLLS_FILE, out)
     print(f"wrote {POLLS_FILE} ({len(polls)} polls)")
     return EXIT_UPDATED
