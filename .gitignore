@@ -3,6 +3,8 @@ node_modules/
 
 # Next.js build output
 .next/
+out/
+web/AGENTS.md
 
 # Python
 __pycache__/
