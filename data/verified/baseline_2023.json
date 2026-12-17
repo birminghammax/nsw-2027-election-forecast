@@ -1,0 +1,6624 @@
+{
+  "schema_version": "1.0.0",
+  "election": "2023 New South Wales state election",
+  "election_date": "2023-03-25",
+  "chamber": "Legislative Assembly",
+  "total_seats": 93,
+  "seats": [
+    {
+      "district": "Albury",
+      "formal_votes": 49788,
+      "primaries": [
+        {
+          "name": "CLANCY Justin",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26368,
+          "pct": 52.9606
+        },
+        {
+          "name": "ROWLAND Marcus",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 11081,
+          "pct": 22.2564
+        },
+        {
+          "name": "DAVERN Eli",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4672,
+          "pct": 9.3838
+        },
+        {
+          "name": "SINCLAIR Peter",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 4009,
+          "pct": 8.0521
+        },
+        {
+          "name": "FERNANDO Asanki",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1263,
+          "pct": 2.5368
+        },
+        {
+          "name": "ROBERTSON Geoffrey",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1224,
+          "pct": 2.4584
+        },
+        {
+          "name": "HAMILTON Ross",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1171,
+          "pct": 2.352
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CLANCY Justin",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 28811,
+          "pct": 66.3282
+        },
+        {
+          "name": "ROWLAND Marcus",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 14626,
+          "pct": 33.6718
+        }
+      ],
+      "tcp_total_votes": 43437,
+      "winner_name": "CLANCY Justin",
+      "winner_party": "LIB",
+      "margin_pct": 16.3282,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 33.6718
+    },
+    {
+      "district": "Auburn",
+      "formal_votes": 46853,
+      "primaries": [
+        {
+          "name": "VOLTZ Lynda",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28167,
+          "pct": 60.1178
+        },
+        {
+          "name": "ZAMAN Mohammed (Haseen)",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 9327,
+          "pct": 19.9069
+        },
+        {
+          "name": "ASGARI Masoomeh",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3237,
+          "pct": 6.9088
+        },
+        {
+          "name": "MORKOS DOUAIHY Julie",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 3162,
+          "pct": 6.7488
+        },
+        {
+          "name": "DAOUD Jamal",
+          "party_raw": "",
+          "party": "IND",
+          "votes": 1733,
+          "pct": 3.6988
+        },
+        {
+          "name": "GOED Shelley",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1227,
+          "pct": 2.6188
+        }
+      ],
+      "tcp": [
+        {
+          "name": "VOLTZ Lynda",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30701,
+          "pct": 73.989
+        },
+        {
+          "name": "ZAMAN Mohammed (Haseen)",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10793,
+          "pct": 26.011
+        }
+      ],
+      "tcp_total_votes": 41494,
+      "winner_name": "VOLTZ Lynda",
+      "winner_party": "ALP",
+      "margin_pct": 23.989,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 73.989
+    },
+    {
+      "district": "Badgerys Creek",
+      "formal_votes": 52078,
+      "primaries": [
+        {
+          "name": "DAVIES Tanya",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26972,
+          "pct": 51.7915
+        },
+        {
+          "name": "THAIN Garion",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 16766,
+          "pct": 32.194
+        },
+        {
+          "name": "GREEN Benjamin",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 4268,
+          "pct": 8.1954
+        },
+        {
+          "name": "BEST Nick",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2751,
+          "pct": 5.2825
+        },
+        {
+          "name": "COOPER Peter",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1321,
+          "pct": 2.5366
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DAVIES Tanya",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 28868,
+          "pct": 60.4768
+        },
+        {
+          "name": "THAIN Garion",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 18866,
+          "pct": 39.5232
+        }
+      ],
+      "tcp_total_votes": 47734,
+      "winner_name": "DAVIES Tanya",
+      "winner_party": "LIB",
+      "margin_pct": 10.4768,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 39.5232
+    },
+    {
+      "district": "Ballina",
+      "formal_votes": 47739,
+      "primaries": [
+        {
+          "name": "SMITH Tamara",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 16792,
+          "pct": 35.1746
+        },
+        {
+          "name": "BOOYENS Josh",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 14535,
+          "pct": 30.4468
+        },
+        {
+          "name": "BROADLEY Andrew",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10880,
+          "pct": 22.7906
+        },
+        {
+          "name": "LOUGHREY Kevin",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3710,
+          "pct": 7.7714
+        },
+        {
+          "name": "JENKINS Peter",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1822,
+          "pct": 3.8166
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SMITH Tamara",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 23897,
+          "pct": 57.718
+        },
+        {
+          "name": "BOOYENS Josh",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 17506,
+          "pct": 42.282
+        }
+      ],
+      "tcp_total_votes": 41403,
+      "winner_name": "SMITH Tamara",
+      "winner_party": "GRN",
+      "margin_pct": 7.718,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Balmain",
+      "formal_votes": 49997,
+      "primaries": [
+        {
+          "name": "SHETTY Kobi",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 20240,
+          "pct": 40.4824
+        },
+        {
+          "name": "SCOTT Philippa",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 18555,
+          "pct": 37.1122
+        },
+        {
+          "name": "LEACH Freya",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 9566,
+          "pct": 19.1331
+        },
+        {
+          "name": "BISGROVE Stephen",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1189,
+          "pct": 2.3781
+        },
+        {
+          "name": "STELZER Glen",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 447,
+          "pct": 0.8941
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SHETTY Kobi",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 22118,
+          "pct": 51.801
+        },
+        {
+          "name": "SCOTT Philippa",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 20580,
+          "pct": 48.199
+        }
+      ],
+      "tcp_total_votes": 42698,
+      "winner_name": "SHETTY Kobi",
+      "winner_party": "GRN",
+      "margin_pct": 1.801,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Bankstown",
+      "formal_votes": 45888,
+      "primaries": [
+        {
+          "name": "DIB Jihad",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27247,
+          "pct": 59.3772
+        },
+        {
+          "name": "TALEB Nathan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11379,
+          "pct": 24.7973
+        },
+        {
+          "name": "NASEDRA Isaac",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2436,
+          "pct": 5.3086
+        },
+        {
+          "name": "ALYATEEM Yosra",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 1306,
+          "pct": 2.8461
+        },
+        {
+          "name": "BODDY Max",
+          "party_raw": "",
+          "party": "IND",
+          "votes": 1223,
+          "pct": 2.6652
+        },
+        {
+          "name": "ABOU-HAIDAR Dorlene",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 893,
+          "pct": 1.946
+        },
+        {
+          "name": "HABIB Luke",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 725,
+          "pct": 1.5799
+        },
+        {
+          "name": "GLINKA Marianne",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 679,
+          "pct": 1.4797
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DIB Jihad",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29210,
+          "pct": 70.3313
+        },
+        {
+          "name": "TALEB Nathan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12322,
+          "pct": 29.6687
+        }
+      ],
+      "tcp_total_votes": 41532,
+      "winner_name": "DIB Jihad",
+      "winner_party": "ALP",
+      "margin_pct": 20.3313,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 70.3313
+    },
+    {
+      "district": "Barwon",
+      "formal_votes": 43837,
+      "primaries": [
+        {
+          "name": "BUTLER Roy",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 19630,
+          "pct": 44.7795
+        },
+        {
+          "name": "TURNER Annette",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 11158,
+          "pct": 25.4534
+        },
+        {
+          "name": "ROBERTS-GARNSEY Joshua",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 6816,
+          "pct": 15.5485
+        },
+        {
+          "name": "BRITTON Paul",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 2983,
+          "pct": 6.8048
+        },
+        {
+          "name": "HARTLEY Ben",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1591,
+          "pct": 3.6294
+        },
+        {
+          "name": "SCHULTZ Pat",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 881,
+          "pct": 2.0097
+        },
+        {
+          "name": "HOWE Stuart",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 460,
+          "pct": 1.0493
+        },
+        {
+          "name": "MCBRIDE Thomas",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 318,
+          "pct": 0.7254
+        }
+      ],
+      "tcp": [
+        {
+          "name": "BUTLER Roy",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 23868,
+          "pct": 65.9939
+        },
+        {
+          "name": "TURNER Annette",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 12299,
+          "pct": 34.0061
+        }
+      ],
+      "tcp_total_votes": 36167,
+      "winner_name": "BUTLER Roy",
+      "winner_party": "IND",
+      "margin_pct": 15.9939,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Bathurst",
+      "formal_votes": 52399,
+      "primaries": [
+        {
+          "name": "TOOLE Paul",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 29873,
+          "pct": 57.0106
+        },
+        {
+          "name": "SHAW Cameron",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 8442,
+          "pct": 16.111
+        },
+        {
+          "name": "SINCLAIR Craig",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3850,
+          "pct": 7.3475
+        },
+        {
+          "name": "NANKERVIS Kay",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3595,
+          "pct": 6.8608
+        },
+        {
+          "name": "TICEHURST Martin",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3449,
+          "pct": 6.5822
+        },
+        {
+          "name": "ZBIK Antony",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1472,
+          "pct": 2.8092
+        },
+        {
+          "name": "WILSON Burchell",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1092,
+          "pct": 2.084
+        },
+        {
+          "name": "BEGG Michael",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 626,
+          "pct": 1.1947
+        }
+      ],
+      "tcp": [
+        {
+          "name": "TOOLE Paul",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 32850,
+          "pct": 73.5706
+        },
+        {
+          "name": "SHAW Cameron",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 11801,
+          "pct": 26.4294
+        }
+      ],
+      "tcp_total_votes": 44651,
+      "winner_name": "TOOLE Paul",
+      "winner_party": "NAT",
+      "margin_pct": 23.5706,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 26.4294
+    },
+    {
+      "district": "Bega",
+      "formal_votes": 51684,
+      "primaries": [
+        {
+          "name": "HOLLAND Michael",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23294,
+          "pct": 45.07
+        },
+        {
+          "name": "FITZPATRICK Russell",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 16268,
+          "pct": 31.4759
+        },
+        {
+          "name": "GRIFF Cathy",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4322,
+          "pct": 8.3624
+        },
+        {
+          "name": "ABBOTT Debra",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3802,
+          "pct": 7.3562
+        },
+        {
+          "name": "WHITE Greg",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2043,
+          "pct": 3.9529
+        },
+        {
+          "name": "HAWKINS Jeffrey",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1199,
+          "pct": 2.3199
+        },
+        {
+          "name": "GEISELHART Karin",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 756,
+          "pct": 1.4627
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HOLLAND Michael",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27835,
+          "pct": 60.4019
+        },
+        {
+          "name": "FITZPATRICK Russell",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 18248,
+          "pct": 39.5981
+        }
+      ],
+      "tcp_total_votes": 46083,
+      "winner_name": "HOLLAND Michael",
+      "winner_party": "ALP",
+      "margin_pct": 10.4019,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 60.4019
+    },
+    {
+      "district": "Blacktown",
+      "formal_votes": 48748,
+      "primaries": [
+        {
+          "name": "BALI Stephen",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27128,
+          "pct": 55.6495
+        },
+        {
+          "name": "GREEN Allan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11637,
+          "pct": 23.8717
+        },
+        {
+          "name": "FOSTER Peter",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2524,
+          "pct": 5.1776
+        },
+        {
+          "name": "HOBBS Leonard",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2521,
+          "pct": 5.1715
+        },
+        {
+          "name": "KERIN Emma",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 2357,
+          "pct": 4.8351
+        },
+        {
+          "name": "MISHALOW Alexander",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1559,
+          "pct": 3.1981
+        },
+        {
+          "name": "MURPHY Patrick",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1022,
+          "pct": 2.0965
+        }
+      ],
+      "tcp": [
+        {
+          "name": "BALI Stephen",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30091,
+          "pct": 69.1223
+        },
+        {
+          "name": "GREEN Allan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13442,
+          "pct": 30.8777
+        }
+      ],
+      "tcp_total_votes": 43533,
+      "winner_name": "BALI Stephen",
+      "winner_party": "ALP",
+      "margin_pct": 19.1223,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 69.1223
+    },
+    {
+      "district": "Blue Mountains",
+      "formal_votes": 53056,
+      "primaries": [
+        {
+          "name": "DOYLE Trish",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28613,
+          "pct": 53.9298
+        },
+        {
+          "name": "BRUCE Sophie-Anne",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12640,
+          "pct": 23.8239
+        },
+        {
+          "name": "CONDIE Jenna",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 6669,
+          "pct": 12.5697
+        },
+        {
+          "name": "KEIGHTLEY Greg",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 2285,
+          "pct": 4.3068
+        },
+        {
+          "name": "PALMER Michelle",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 1901,
+          "pct": 3.583
+        },
+        {
+          "name": "MARSCHALL Richard",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 948,
+          "pct": 1.7868
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DOYLE Trish",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 35536,
+          "pct": 71.893
+        },
+        {
+          "name": "BRUCE Sophie-Anne",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13893,
+          "pct": 28.107
+        }
+      ],
+      "tcp_total_votes": 49429,
+      "winner_name": "DOYLE Trish",
+      "winner_party": "ALP",
+      "margin_pct": 21.893,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 71.893
+    },
+    {
+      "district": "Cabramatta",
+      "formal_votes": 51329,
+      "primaries": [
+        {
+          "name": "VO Tri",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 21213,
+          "pct": 41.3275
+        },
+        {
+          "name": "NGUYEN Courtney",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11604,
+          "pct": 22.6071
+        },
+        {
+          "name": "HOANG Kate",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 8522,
+          "pct": 16.6027
+        },
+        {
+          "name": "SMALING Mark",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 5046,
+          "pct": 9.8307
+        },
+        {
+          "name": "CHIA DAVIS Roz",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2645,
+          "pct": 5.153
+        },
+        {
+          "name": "MOUSSA Randa",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 2299,
+          "pct": 4.4789
+        }
+      ],
+      "tcp": [
+        {
+          "name": "VO Tri",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24460,
+          "pct": 61.8036
+        },
+        {
+          "name": "NGUYEN Courtney",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 15117,
+          "pct": 38.1964
+        }
+      ],
+      "tcp_total_votes": 39577,
+      "winner_name": "VO Tri",
+      "winner_party": "ALP",
+      "margin_pct": 11.8036,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 61.8036
+    },
+    {
+      "district": "Camden",
+      "formal_votes": 54072,
+      "primaries": [
+        {
+          "name": "QUINNELL Sally",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 21945,
+          "pct": 40.5848
+        },
+        {
+          "name": "SIDGREAVES Peter",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 19686,
+          "pct": 36.407
+        },
+        {
+          "name": "DOLLIN Garry",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 7437,
+          "pct": 13.7539
+        },
+        {
+          "name": "RIVERA Emily",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3136,
+          "pct": 5.7997
+        },
+        {
+          "name": "BIJOK Jessie",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1868,
+          "pct": 3.4547
+        }
+      ],
+      "tcp": [
+        {
+          "name": "QUINNELL Sally",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25060,
+          "pct": 53.0011
+        },
+        {
+          "name": "SIDGREAVES Peter",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 22222,
+          "pct": 46.9989
+        }
+      ],
+      "tcp_total_votes": 47282,
+      "winner_name": "QUINNELL Sally",
+      "winner_party": "ALP",
+      "margin_pct": 3.0011,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 53.0011
+    },
+    {
+      "district": "Campbelltown",
+      "formal_votes": 47728,
+      "primaries": [
+        {
+          "name": "WARREN Greg",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25629,
+          "pct": 53.698
+        },
+        {
+          "name": "PAUDEL Gypshouna",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 8104,
+          "pct": 16.9796
+        },
+        {
+          "name": "ZAHRA Adam",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 5498,
+          "pct": 11.5194
+        },
+        {
+          "name": "RIVERA Jayden",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2876,
+          "pct": 6.0258
+        },
+        {
+          "name": "SICARI Rosa (Rosetta)",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 2339,
+          "pct": 4.9007
+        },
+        {
+          "name": "TWADDELL Matt",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1866,
+          "pct": 3.9097
+        },
+        {
+          "name": "JONES Howard",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 867,
+          "pct": 1.8165
+        },
+        {
+          "name": "GALIELL Tofick",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 549,
+          "pct": 1.1503
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WARREN Greg",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28764,
+          "pct": 73.2934
+        },
+        {
+          "name": "PAUDEL Gypshouna",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10481,
+          "pct": 26.7066
+        }
+      ],
+      "tcp_total_votes": 39245,
+      "winner_name": "WARREN Greg",
+      "winner_party": "ALP",
+      "margin_pct": 23.2934,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 73.2934
+    },
+    {
+      "district": "Canterbury",
+      "formal_votes": 48283,
+      "primaries": [
+        {
+          "name": "COTSIS Sophie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28892,
+          "pct": 59.8389
+        },
+        {
+          "name": "BOUMANSOUR Nemr",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 8341,
+          "pct": 17.2752
+        },
+        {
+          "name": "SCHOTT Bradley",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4354,
+          "pct": 9.0177
+        },
+        {
+          "name": "HADCHITI Vanessa",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 3941,
+          "pct": 8.1623
+        },
+        {
+          "name": "SINACORI Joe",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1379,
+          "pct": 2.8561
+        },
+        {
+          "name": "KING Kacey",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1376,
+          "pct": 2.8499
+        }
+      ],
+      "tcp": [
+        {
+          "name": "COTSIS Sophie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 32829,
+          "pct": 75.7773
+        },
+        {
+          "name": "BOUMANSOUR Nemr",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10494,
+          "pct": 24.2227
+        }
+      ],
+      "tcp_total_votes": 43323,
+      "winner_name": "COTSIS Sophie",
+      "winner_party": "ALP",
+      "margin_pct": 25.7773,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 75.7773
+    },
+    {
+      "district": "Castle Hill",
+      "formal_votes": 53427,
+      "primaries": [
+        {
+          "name": "HODGES Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 27085,
+          "pct": 50.6953
+        },
+        {
+          "name": "CARTWRIGHT Tina",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 15159,
+          "pct": 28.3733
+        },
+        {
+          "name": "KORDROSTAMI Tina",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4786,
+          "pct": 8.958
+        },
+        {
+          "name": "TRINH My",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 3642,
+          "pct": 6.8168
+        },
+        {
+          "name": "CLAUS Eric",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1403,
+          "pct": 2.626
+        },
+        {
+          "name": "ORGAN Nathan",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1352,
+          "pct": 2.5306
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HODGES Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 29223,
+          "pct": 60.9028
+        },
+        {
+          "name": "CARTWRIGHT Tina",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 18760,
+          "pct": 39.0972
+        }
+      ],
+      "tcp_total_votes": 47983,
+      "winner_name": "HODGES Mark",
+      "winner_party": "LIB",
+      "margin_pct": 10.9028,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 39.0972
+    },
+    {
+      "district": "Cessnock",
+      "formal_votes": 52781,
+      "primaries": [
+        {
+          "name": "BARR Clayton",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25719,
+          "pct": 48.7278
+        },
+        {
+          "name": "KING Quintin",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 8059,
+          "pct": 15.2688
+        },
+        {
+          "name": "FENWICK Andrew",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 6294,
+          "pct": 11.9247
+        },
+        {
+          "name": "BARNHAM Ash",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 5877,
+          "pct": 11.1347
+        },
+        {
+          "name": "NAIRN Llynda",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3476,
+          "pct": 6.5857
+        },
+        {
+          "name": "DAVIES Victoria",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 2141,
+          "pct": 4.0564
+        },
+        {
+          "name": "JONES Graham",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1215,
+          "pct": 2.302
+        }
+      ],
+      "tcp": [
+        {
+          "name": "BARR Clayton",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29964,
+          "pct": 73.389
+        },
+        {
+          "name": "KING Quintin",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 10865,
+          "pct": 26.611
+        }
+      ],
+      "tcp_total_votes": 40829,
+      "winner_name": "BARR Clayton",
+      "winner_party": "ALP",
+      "margin_pct": 23.389,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Charlestown",
+      "formal_votes": 52981,
+      "primaries": [
+        {
+          "name": "HARRISON Jodie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30432,
+          "pct": 57.4395
+        },
+        {
+          "name": "ANTCLIFF Jack",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13178,
+          "pct": 24.8731
+        },
+        {
+          "name": "WATKINSON Greg",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 6778,
+          "pct": 12.7933
+        },
+        {
+          "name": "ROLFE Marie",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2593,
+          "pct": 4.8942
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HARRISON Jodie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 35300,
+          "pct": 71.0862
+        },
+        {
+          "name": "ANTCLIFF Jack",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 14358,
+          "pct": 28.9138
+        }
+      ],
+      "tcp_total_votes": 49658,
+      "winner_name": "HARRISON Jodie",
+      "winner_party": "ALP",
+      "margin_pct": 21.0862,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 71.0862
+    },
+    {
+      "district": "Clarence",
+      "formal_votes": 48933,
+      "primaries": [
+        {
+          "name": "WILLIAMSON Richie",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 24247,
+          "pct": 49.5514
+        },
+        {
+          "name": "ANKERSMIT Leon",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10700,
+          "pct": 21.8666
+        },
+        {
+          "name": "CLANCY Greg",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3739,
+          "pct": 7.6411
+        },
+        {
+          "name": "RAYNER Mark",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 3708,
+          "pct": 7.5777
+        },
+        {
+          "name": "NOVAK Debrah",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3433,
+          "pct": 7.0157
+        },
+        {
+          "name": "LEVI Nicki",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1320,
+          "pct": 2.6976
+        },
+        {
+          "name": "KELLER George",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1061,
+          "pct": 2.1683
+        },
+        {
+          "name": "DUROUX Brett",
+          "party_raw": "",
+          "party": "IND",
+          "votes": 725,
+          "pct": 1.4816
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WILLIAMSON Richie",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 26475,
+          "pct": 64.2504
+        },
+        {
+          "name": "ANKERSMIT Leon",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 14731,
+          "pct": 35.7496
+        }
+      ],
+      "tcp_total_votes": 41206,
+      "winner_name": "WILLIAMSON Richie",
+      "winner_party": "NAT",
+      "margin_pct": 14.2504,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 35.7496
+    },
+    {
+      "district": "Coffs Harbour",
+      "formal_votes": 49229,
+      "primaries": [
+        {
+          "name": "SINGH Gurmesh",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 25319,
+          "pct": 51.4311
+        },
+        {
+          "name": "JUDGE Tony",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10263,
+          "pct": 20.8475
+        },
+        {
+          "name": "TOWNLEY Sally",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 5978,
+          "pct": 12.1432
+        },
+        {
+          "name": "ELLISTON Tihema",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2917,
+          "pct": 5.9254
+        },
+        {
+          "name": "NOTT Tim",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2814,
+          "pct": 5.7161
+        },
+        {
+          "name": "PEARCE Kellie",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1096,
+          "pct": 2.2263
+        },
+        {
+          "name": "CULLY Ruth",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 842,
+          "pct": 1.7104
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SINGH Gurmesh",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 27458,
+          "pct": 63.244
+        },
+        {
+          "name": "JUDGE Tony",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 15958,
+          "pct": 36.756
+        }
+      ],
+      "tcp_total_votes": 43416,
+      "winner_name": "SINGH Gurmesh",
+      "winner_party": "NAT",
+      "margin_pct": 13.244,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 36.756
+    },
+    {
+      "district": "Coogee",
+      "formal_votes": 49004,
+      "primaries": [
+        {
+          "name": "O'NEILL Marjorie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22153,
+          "pct": 45.2065
+        },
+        {
+          "name": "VON MUENSTER Kylie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 16121,
+          "pct": 32.8973
+        },
+        {
+          "name": "PANDOLFINI Rafaela",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 7927,
+          "pct": 16.1762
+        },
+        {
+          "name": "MURRAY Lluisa",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1058,
+          "pct": 2.159
+        },
+        {
+          "name": "MOSQUERA Alicia",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 924,
+          "pct": 1.8856
+        },
+        {
+          "name": "GARROD Simon",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 821,
+          "pct": 1.6754
+        }
+      ],
+      "tcp": [
+        {
+          "name": "O'NEILL Marjorie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28440,
+          "pct": 62.2851
+        },
+        {
+          "name": "VON MUENSTER Kylie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17221,
+          "pct": 37.7149
+        }
+      ],
+      "tcp_total_votes": 45661,
+      "winner_name": "O'NEILL Marjorie",
+      "winner_party": "ALP",
+      "margin_pct": 12.2851,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 62.2851
+    },
+    {
+      "district": "Cootamundra",
+      "formal_votes": 48848,
+      "primaries": [
+        {
+          "name": "COOKE Steph",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 34470,
+          "pct": 70.5658
+        },
+        {
+          "name": "DAHLITZ Chris",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 6566,
+          "pct": 13.4417
+        },
+        {
+          "name": "CULLEN Jake",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 4209,
+          "pct": 8.6165
+        },
+        {
+          "name": "PASSLOW Jeffrey",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 1198,
+          "pct": 2.4525
+        },
+        {
+          "name": "YOUNG Robert",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1113,
+          "pct": 2.2785
+        },
+        {
+          "name": "FISHER Brian",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 674,
+          "pct": 1.3798
+        },
+        {
+          "name": "O'ROURKE Chris",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 618,
+          "pct": 1.2651
+        }
+      ],
+      "tcp": [
+        {
+          "name": "COOKE Steph",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 36446,
+          "pct": 82.0763
+        },
+        {
+          "name": "DAHLITZ Chris",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 7959,
+          "pct": 17.9237
+        }
+      ],
+      "tcp_total_votes": 44405,
+      "winner_name": "COOKE Steph",
+      "winner_party": "NAT",
+      "margin_pct": 32.0763,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 17.9237
+    },
+    {
+      "district": "Cronulla",
+      "formal_votes": 52612,
+      "primaries": [
+        {
+          "name": "SPEAKMAN Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 28505,
+          "pct": 54.1797
+        },
+        {
+          "name": "CONSTANCE Paul",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 14468,
+          "pct": 27.4994
+        },
+        {
+          "name": "DYSON Catherine",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4585,
+          "pct": 8.7147
+        },
+        {
+          "name": "IBBOTSON Craig",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 3197,
+          "pct": 6.0766
+        },
+        {
+          "name": "MORAN Richard",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1012,
+          "pct": 1.9235
+        },
+        {
+          "name": "GIANNAKIS Domna",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 845,
+          "pct": 1.6061
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SPEAKMAN Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 30407,
+          "pct": 63.7864
+        },
+        {
+          "name": "CONSTANCE Paul",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 17263,
+          "pct": 36.2136
+        }
+      ],
+      "tcp_total_votes": 47670,
+      "winner_name": "SPEAKMAN Mark",
+      "winner_party": "LIB",
+      "margin_pct": 13.7864,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 36.2136
+    },
+    {
+      "district": "Davidson",
+      "formal_votes": 53319,
+      "primaries": [
+        {
+          "name": "CROSS Matt",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 28865,
+          "pct": 54.1364
+        },
+        {
+          "name": "EDELSTEIN Karyn",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10917,
+          "pct": 20.4749
+        },
+        {
+          "name": "KITSON Janine",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 6080,
+          "pct": 11.4031
+        },
+        {
+          "name": "ATKINSON Caroline",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 6060,
+          "pct": 11.3656
+        },
+        {
+          "name": "WILLS Andrew",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1397,
+          "pct": 2.6201
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CROSS Matt",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 30821,
+          "pct": 63.9254
+        },
+        {
+          "name": "EDELSTEIN Karyn",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 17393,
+          "pct": 36.0746
+        }
+      ],
+      "tcp_total_votes": 48214,
+      "winner_name": "CROSS Matt",
+      "winner_party": "LIB",
+      "margin_pct": 13.9254,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 36.0746
+    },
+    {
+      "district": "Drummoyne",
+      "formal_votes": 51639,
+      "primaries": [
+        {
+          "name": "DI PASQUA Stephanie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 24526,
+          "pct": 47.4951
+        },
+        {
+          "name": "LITTLE Julia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 20182,
+          "pct": 39.0829
+        },
+        {
+          "name": "JAGO Charles",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5149,
+          "pct": 9.9711
+        },
+        {
+          "name": "CONAGHAN Patrick",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1782,
+          "pct": 3.4509
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DI PASQUA Stephanie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25308,
+          "pct": 51.3024
+        },
+        {
+          "name": "LITTLE Julia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24023,
+          "pct": 48.6976
+        }
+      ],
+      "tcp_total_votes": 49331,
+      "winner_name": "DI PASQUA Stephanie",
+      "winner_party": "LIB",
+      "margin_pct": 1.3024,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 48.6976
+    },
+    {
+      "district": "Dubbo",
+      "formal_votes": 49544,
+      "primaries": [
+        {
+          "name": "SAUNDERS Dugald",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 26907,
+          "pct": 54.3093
+        },
+        {
+          "name": "BLACK Josh",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10859,
+          "pct": 21.9179
+        },
+        {
+          "name": "RICHARDSON Kate",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 7035,
+          "pct": 14.1995
+        },
+        {
+          "name": "LITTLEJOHN Mark",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2197,
+          "pct": 4.4344
+        },
+        {
+          "name": "THOMAS Robyn",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 1761,
+          "pct": 3.5544
+        },
+        {
+          "name": "NUGENT Anthony",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 785,
+          "pct": 1.5845
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SAUNDERS Dugald",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 29479,
+          "pct": 68.5654
+        },
+        {
+          "name": "BLACK Josh",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 13515,
+          "pct": 31.4346
+        }
+      ],
+      "tcp_total_votes": 42994,
+      "winner_name": "SAUNDERS Dugald",
+      "winner_party": "NAT",
+      "margin_pct": 18.5654,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 31.4346
+    },
+    {
+      "district": "East Hills",
+      "formal_votes": 50393,
+      "primaries": [
+        {
+          "name": "WILKINSON Kylie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22140,
+          "pct": 43.9347
+        },
+        {
+          "name": "LINDSAY Wendy",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 21996,
+          "pct": 43.6489
+        },
+        {
+          "name": "HANNA Natalie",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3578,
+          "pct": 7.1002
+        },
+        {
+          "name": "BROGAN Chris",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2679,
+          "pct": 5.3162
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WILKINSON Kylie",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24677,
+          "pct": 51.7446
+        },
+        {
+          "name": "LINDSAY Wendy",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23013,
+          "pct": 48.2554
+        }
+      ],
+      "tcp_total_votes": 47690,
+      "winner_name": "WILKINSON Kylie",
+      "winner_party": "ALP",
+      "margin_pct": 1.7446,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 51.7446
+    },
+    {
+      "district": "Epping",
+      "formal_votes": 51985,
+      "primaries": [
+        {
+          "name": "PERROTTET Dominic",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25439,
+          "pct": 48.9353
+        },
+        {
+          "name": "MASCARENHAS Alan",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 17599,
+          "pct": 33.854
+        },
+        {
+          "name": "BRADLEY Phil",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5489,
+          "pct": 10.5588
+        },
+        {
+          "name": "WATERSON Victor",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1322,
+          "pct": 2.543
+        },
+        {
+          "name": "TERCEIRO Carmen",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1091,
+          "pct": 2.0987
+        },
+        {
+          "name": "MOLLOY Bradley",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1045,
+          "pct": 2.0102
+        }
+      ],
+      "tcp": [
+        {
+          "name": "PERROTTET Dominic",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26648,
+          "pct": 54.7625
+        },
+        {
+          "name": "MASCARENHAS Alan",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22013,
+          "pct": 45.2375
+        }
+      ],
+      "tcp_total_votes": 48661,
+      "winner_name": "PERROTTET Dominic",
+      "winner_party": "LIB",
+      "margin_pct": 4.7625,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 45.2375
+    },
+    {
+      "district": "Fairfield",
+      "formal_votes": 47598,
+      "primaries": [
+        {
+          "name": "SALIBA David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24340,
+          "pct": 51.1366
+        },
+        {
+          "name": "PILLAI Aaryen",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 9675,
+          "pct": 20.3265
+        },
+        {
+          "name": "ODESH Hikmat",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 4891,
+          "pct": 10.2756
+        },
+        {
+          "name": "LOVERO Severino",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3219,
+          "pct": 6.7629
+        },
+        {
+          "name": "BALL Monika",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2615,
+          "pct": 5.4939
+        },
+        {
+          "name": "POTKONYAK Jacob",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1841,
+          "pct": 3.8678
+        },
+        {
+          "name": "LEGGATT Robyn",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 1017,
+          "pct": 2.1366
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SALIBA David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27792,
+          "pct": 70.8871
+        },
+        {
+          "name": "PILLAI Aaryen",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11414,
+          "pct": 29.1129
+        }
+      ],
+      "tcp_total_votes": 39206,
+      "winner_name": "SALIBA David",
+      "winner_party": "ALP",
+      "margin_pct": 20.8871,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 70.8871
+    },
+    {
+      "district": "Gosford",
+      "formal_votes": 49018,
+      "primaries": [
+        {
+          "name": "TESCH Liesl",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24703,
+          "pct": 50.3958
+        },
+        {
+          "name": "BOCKING Dee",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13881,
+          "pct": 28.3182
+        },
+        {
+          "name": "VAN HAREN Hilary",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4553,
+          "pct": 9.2884
+        },
+        {
+          "name": "FREEMAN Larry",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 2071,
+          "pct": 4.225
+        },
+        {
+          "name": "BELLAMY Lisa",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1668,
+          "pct": 3.4028
+        },
+        {
+          "name": "MCCALLUM Emily",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1336,
+          "pct": 2.7255
+        },
+        {
+          "name": "SOETENS Ineka",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 806,
+          "pct": 1.6443
+        }
+      ],
+      "tcp": [
+        {
+          "name": "TESCH Liesl",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29023,
+          "pct": 65.3863
+        },
+        {
+          "name": "BOCKING Dee",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 15364,
+          "pct": 34.6137
+        }
+      ],
+      "tcp_total_votes": 44387,
+      "winner_name": "TESCH Liesl",
+      "winner_party": "ALP",
+      "margin_pct": 15.3863,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 65.3863
+    },
+    {
+      "district": "Goulburn",
+      "formal_votes": 50775,
+      "primaries": [
+        {
+          "name": "TUCKERMAN Wendy",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 20737,
+          "pct": 40.841
+        },
+        {
+          "name": "PILBROW Michael",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 18028,
+          "pct": 35.5057
+        },
+        {
+          "name": "WOOD Andrew",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 6891,
+          "pct": 13.5716
+        },
+        {
+          "name": "OLSEN Gregory John",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3587,
+          "pct": 7.0645
+        },
+        {
+          "name": "LOGAN Margaret",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1532,
+          "pct": 3.0172
+        }
+      ],
+      "tcp": [
+        {
+          "name": "TUCKERMAN Wendy",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23185,
+          "pct": 51.2942
+        },
+        {
+          "name": "PILBROW Michael",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22015,
+          "pct": 48.7058
+        }
+      ],
+      "tcp_total_votes": 45200,
+      "winner_name": "TUCKERMAN Wendy",
+      "winner_party": "LIB",
+      "margin_pct": 1.2942,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 48.7058
+    },
+    {
+      "district": "Granville",
+      "formal_votes": 48687,
+      "primaries": [
+        {
+          "name": "FINN Julia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27163,
+          "pct": 55.7911
+        },
+        {
+          "name": "MASUM Anm",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 9766,
+          "pct": 20.0587
+        },
+        {
+          "name": "SAAD Charbel",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3907,
+          "pct": 8.0247
+        },
+        {
+          "name": "HADCHITI John",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 3792,
+          "pct": 7.7885
+        },
+        {
+          "name": "CASTLE Janet",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2755,
+          "pct": 5.6586
+        },
+        {
+          "name": "LAXMANALAL Rohan",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1304,
+          "pct": 2.6783
+        }
+      ],
+      "tcp": [
+        {
+          "name": "FINN Julia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30413,
+          "pct": 71.4994
+        },
+        {
+          "name": "MASUM Anm",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12123,
+          "pct": 28.5006
+        }
+      ],
+      "tcp_total_votes": 42536,
+      "winner_name": "FINN Julia",
+      "winner_party": "ALP",
+      "margin_pct": 21.4994,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 71.4994
+    },
+    {
+      "district": "Hawkesbury",
+      "formal_votes": 53179,
+      "primaries": [
+        {
+          "name": "PRESTON Robyn",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23283,
+          "pct": 43.7823
+        },
+        {
+          "name": "KOTLASH Amanda",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 13532,
+          "pct": 25.4461
+        },
+        {
+          "name": "POPOVSKI Susane",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 5476,
+          "pct": 10.2973
+        },
+        {
+          "name": "WHEELER Danielle",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3977,
+          "pct": 7.4785
+        },
+        {
+          "name": "MAGUIRE Angela",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2275,
+          "pct": 4.278
+        },
+        {
+          "name": "DOGRAMACI Eddie",
+          "party_raw": "The Small Business Party",
+          "party": "OTH",
+          "votes": 2025,
+          "pct": 3.8079
+        },
+        {
+          "name": "PETTITT Tony",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1486,
+          "pct": 2.7943
+        },
+        {
+          "name": "CARREY Elissa",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1125,
+          "pct": 2.1155
+        }
+      ],
+      "tcp": [
+        {
+          "name": "PRESTON Robyn",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26004,
+          "pct": 59.8288
+        },
+        {
+          "name": "KOTLASH Amanda",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 17460,
+          "pct": 40.1712
+        }
+      ],
+      "tcp_total_votes": 43464,
+      "winner_name": "PRESTON Robyn",
+      "winner_party": "LIB",
+      "margin_pct": 9.8288,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 40.1712
+    },
+    {
+      "district": "Heathcote",
+      "formal_votes": 52723,
+      "primaries": [
+        {
+          "name": "STUART Maryanne",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23301,
+          "pct": 44.1951
+        },
+        {
+          "name": "EVANS Lee",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 18122,
+          "pct": 34.3721
+        },
+        {
+          "name": "RIACH Cooper",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 6571,
+          "pct": 12.4633
+        },
+        {
+          "name": "AMBROSE Sean",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 1926,
+          "pct": 3.6531
+        },
+        {
+          "name": "PERKETT Arielle",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1434,
+          "pct": 2.7199
+        },
+        {
+          "name": "BRAGG Matthew",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1369,
+          "pct": 2.5966
+        }
+      ],
+      "tcp": [
+        {
+          "name": "STUART Maryanne",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29050,
+          "pct": 59.9488
+        },
+        {
+          "name": "EVANS Lee",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 19408,
+          "pct": 40.0512
+        }
+      ],
+      "tcp_total_votes": 48458,
+      "winner_name": "STUART Maryanne",
+      "winner_party": "ALP",
+      "margin_pct": 9.9488,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 59.9488
+    },
+    {
+      "district": "Heffron",
+      "formal_votes": 45171,
+      "primaries": [
+        {
+          "name": "HOENIG Ron",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22458,
+          "pct": 49.7177
+        },
+        {
+          "name": "DEVINE Francis",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 9597,
+          "pct": 21.2459
+        },
+        {
+          "name": "VEITCH Philipa",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 8559,
+          "pct": 18.948
+        },
+        {
+          "name": "KILHAM Sarina",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1538,
+          "pct": 3.4048
+        },
+        {
+          "name": "PAULL Linda",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1252,
+          "pct": 2.7717
+        },
+        {
+          "name": "GODFREY Ann",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 889,
+          "pct": 1.9681
+        },
+        {
+          "name": "EVANS Rachel",
+          "party_raw": "Socialist Alliance",
+          "party": "OTH",
+          "votes": 878,
+          "pct": 1.9437
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HOENIG Ron",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29757,
+          "pct": 73.2859
+        },
+        {
+          "name": "DEVINE Francis",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10847,
+          "pct": 26.7141
+        }
+      ],
+      "tcp_total_votes": 40604,
+      "winner_name": "HOENIG Ron",
+      "winner_party": "ALP",
+      "margin_pct": 23.2859,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 73.2859
+    },
+    {
+      "district": "Holsworthy",
+      "formal_votes": 48791,
+      "primaries": [
+        {
+          "name": "AYYAD Tina",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 20449,
+          "pct": 41.9114
+        },
+        {
+          "name": "MARONEY Mick",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19284,
+          "pct": 39.5237
+        },
+        {
+          "name": "INGARFILL James",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 4165,
+          "pct": 8.5364
+        },
+        {
+          "name": "KERLE Chris",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2719,
+          "pct": 5.5727
+        },
+        {
+          "name": "SWINBOURN Deborah",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2174,
+          "pct": 4.4557
+        }
+      ],
+      "tcp": [
+        {
+          "name": "AYYAD Tina",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 22359,
+          "pct": 50.3729
+        },
+        {
+          "name": "MARONEY Mick",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22028,
+          "pct": 49.6271
+        }
+      ],
+      "tcp_total_votes": 44387,
+      "winner_name": "AYYAD Tina",
+      "winner_party": "LIB",
+      "margin_pct": 0.3729,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 49.6271
+    },
+    {
+      "district": "Hornsby",
+      "formal_votes": 54166,
+      "primaries": [
+        {
+          "name": "KEAN Matt",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23451,
+          "pct": 43.2947
+        },
+        {
+          "name": "HOILE Melissa",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 13418,
+          "pct": 24.772
+        },
+        {
+          "name": "SALITRA Tania",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 7738,
+          "pct": 14.2857
+        },
+        {
+          "name": "BUSCH Steve",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 4298,
+          "pct": 7.9349
+        },
+        {
+          "name": "GRIMSHAW Jeffrey",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 2125,
+          "pct": 3.9231
+        },
+        {
+          "name": "CASWELL Benjamin",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1557,
+          "pct": 2.8745
+        },
+        {
+          "name": "THOMAS Justin",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 918,
+          "pct": 1.6948
+        },
+        {
+          "name": "DIGNAM Adrian",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 661,
+          "pct": 1.2203
+        }
+      ],
+      "tcp": [
+        {
+          "name": "KEAN Matt",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26506,
+          "pct": 58.0394
+        },
+        {
+          "name": "HOILE Melissa",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19163,
+          "pct": 41.9606
+        }
+      ],
+      "tcp_total_votes": 45669,
+      "winner_name": "KEAN Matt",
+      "winner_party": "LIB",
+      "margin_pct": 8.0394,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 41.9606
+    },
+    {
+      "district": "Keira",
+      "formal_votes": 50026,
+      "primaries": [
+        {
+          "name": "PARK Ryan",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28938,
+          "pct": 57.8459
+        },
+        {
+          "name": "SHIPP Noah",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10924,
+          "pct": 21.8366
+        },
+        {
+          "name": "DOCKER Kit",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 7297,
+          "pct": 14.5864
+        },
+        {
+          "name": "ANTHONY Andrew",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2867,
+          "pct": 5.731
+        }
+      ],
+      "tcp": [
+        {
+          "name": "PARK Ryan",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 34592,
+          "pct": 74.1506
+        },
+        {
+          "name": "SHIPP Noah",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12059,
+          "pct": 25.8494
+        }
+      ],
+      "tcp_total_votes": 46651,
+      "winner_name": "PARK Ryan",
+      "winner_party": "ALP",
+      "margin_pct": 24.1506,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 74.1506
+    },
+    {
+      "district": "Kellyville",
+      "formal_votes": 53193,
+      "primaries": [
+        {
+          "name": "WILLIAMS Ray",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 29450,
+          "pct": 55.3644
+        },
+        {
+          "name": "KARKI Alex",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 16571,
+          "pct": 31.1526
+        },
+        {
+          "name": "GHAYYEM Thelma",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4235,
+          "pct": 7.9616
+        },
+        {
+          "name": "BOYD Heather",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1569,
+          "pct": 2.9496
+        },
+        {
+          "name": "AKKARI Ingrid",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1368,
+          "pct": 2.5718
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WILLIAMS Ray",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 30682,
+          "pct": 60.9556
+        },
+        {
+          "name": "KARKI Alex",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19653,
+          "pct": 39.0444
+        }
+      ],
+      "tcp_total_votes": 50335,
+      "winner_name": "WILLIAMS Ray",
+      "winner_party": "LIB",
+      "margin_pct": 10.9556,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 39.0444
+    },
+    {
+      "district": "Kiama",
+      "formal_votes": 52371,
+      "primaries": [
+        {
+          "name": "WARD Gareth",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 20316,
+          "pct": 38.7925
+        },
+        {
+          "name": "McINERNEY Katelin",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 18010,
+          "pct": 34.3893
+        },
+        {
+          "name": "GIBBONS Melanie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 6301,
+          "pct": 12.0315
+        },
+        {
+          "name": "GRAY Tonia",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5833,
+          "pct": 11.1378
+        },
+        {
+          "name": "GILL John",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1911,
+          "pct": 3.649
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WARD Gareth",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 23018,
+          "pct": 50.7597
+        },
+        {
+          "name": "McINERNEY Katelin",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22329,
+          "pct": 49.2403
+        }
+      ],
+      "tcp_total_votes": 45347,
+      "winner_name": "WARD Gareth",
+      "winner_party": "IND",
+      "margin_pct": 0.7597,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Kogarah",
+      "formal_votes": 50993,
+      "primaries": [
+        {
+          "name": "MINNS Chris",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30916,
+          "pct": 60.6279
+        },
+        {
+          "name": "CHUNG Craig",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 14380,
+          "pct": 28.1999
+        },
+        {
+          "name": "YUEN Tracy",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3511,
+          "pct": 6.8853
+        },
+        {
+          "name": "STOLZ Troy",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2186,
+          "pct": 4.2869
+        }
+      ],
+      "tcp": [
+        {
+          "name": "MINNS Chris",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 33393,
+          "pct": 68.266
+        },
+        {
+          "name": "CHUNG Craig",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 15523,
+          "pct": 31.734
+        }
+      ],
+      "tcp_total_votes": 48916,
+      "winner_name": "MINNS Chris",
+      "winner_party": "ALP",
+      "margin_pct": 18.266,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 68.266
+    },
+    {
+      "district": "Lake Macquarie",
+      "formal_votes": 50609,
+      "primaries": [
+        {
+          "name": "PIPER Greg",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 29093,
+          "pct": 57.4858
+        },
+        {
+          "name": "RYAN Steve",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10031,
+          "pct": 19.8206
+        },
+        {
+          "name": "BEER Joshua",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 5091,
+          "pct": 10.0595
+        },
+        {
+          "name": "LESAGE Jason",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3203,
+          "pct": 6.3289
+        },
+        {
+          "name": "GRIERSON Kim",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2430,
+          "pct": 4.8015
+        },
+        {
+          "name": "GORE-ESCALANTE Felipe",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 761,
+          "pct": 1.5037
+        }
+      ],
+      "tcp": [
+        {
+          "name": "PIPER Greg",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 32905,
+          "pct": 74.1154
+        },
+        {
+          "name": "RYAN Steve",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 11492,
+          "pct": 25.8846
+        }
+      ],
+      "tcp_total_votes": 44397,
+      "winner_name": "PIPER Greg",
+      "winner_party": "IND",
+      "margin_pct": 24.1154,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Lane Cove",
+      "formal_votes": 52060,
+      "primaries": [
+        {
+          "name": "ROBERTS Anthony",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23463,
+          "pct": 45.0692
+        },
+        {
+          "name": "PEDERSEN Penelope",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 12469,
+          "pct": 23.9512
+        },
+        {
+          "name": "DAVIDSON Victoria",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 10608,
+          "pct": 20.3765
+        },
+        {
+          "name": "ARMSTRONG Heather",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4331,
+          "pct": 8.3192
+        },
+        {
+          "name": "WISE Ben",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1189,
+          "pct": 2.2839
+        }
+      ],
+      "tcp": [
+        {
+          "name": "ROBERTS Anthony",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26245,
+          "pct": 55.4956
+        },
+        {
+          "name": "PEDERSEN Penelope",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 21047,
+          "pct": 44.5044
+        }
+      ],
+      "tcp_total_votes": 47292,
+      "winner_name": "ROBERTS Anthony",
+      "winner_party": "LIB",
+      "margin_pct": 5.4956,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 44.5044
+    },
+    {
+      "district": "Leppington",
+      "formal_votes": 50666,
+      "primaries": [
+        {
+          "name": "HAGARTY Nathan",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25499,
+          "pct": 50.3276
+        },
+        {
+          "name": "FEDELI Therese",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17570,
+          "pct": 34.6781
+        },
+        {
+          "name": "TAMHANKAR Mandar",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 3807,
+          "pct": 7.5139
+        },
+        {
+          "name": "SHUKLA Apurva",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2536,
+          "pct": 5.0053
+        },
+        {
+          "name": "SAJN Danica",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1254,
+          "pct": 2.475
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HAGARTY Nathan",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27625,
+          "pct": 58.8705
+        },
+        {
+          "name": "FEDELI Therese",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 19300,
+          "pct": 41.1295
+        }
+      ],
+      "tcp_total_votes": 46925,
+      "winner_name": "HAGARTY Nathan",
+      "winner_party": "ALP",
+      "margin_pct": 8.8705,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 58.8705
+    },
+    {
+      "district": "Lismore",
+      "formal_votes": 48686,
+      "primaries": [
+        {
+          "name": "SAFFIN Janelle",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 21615,
+          "pct": 44.3967
+        },
+        {
+          "name": "RUBIN Alex",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 13581,
+          "pct": 27.8951
+        },
+        {
+          "name": "GUISE Adam",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 6979,
+          "pct": 14.3347
+        },
+        {
+          "name": "BERTALLI Matthew",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3347,
+          "pct": 6.8747
+        },
+        {
+          "name": "ROSAYRO Vanessa",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1196,
+          "pct": 2.4566
+        },
+        {
+          "name": "McKENZIE James",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 791,
+          "pct": 1.6247
+        },
+        {
+          "name": "HONNIBALL Ross",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 666,
+          "pct": 1.3679
+        },
+        {
+          "name": "CROSTHWAITE Allen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 511,
+          "pct": 1.0496
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SAFFIN Janelle",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28163,
+          "pct": 64.989
+        },
+        {
+          "name": "RUBIN Alex",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 15172,
+          "pct": 35.011
+        }
+      ],
+      "tcp_total_votes": 43335,
+      "winner_name": "SAFFIN Janelle",
+      "winner_party": "ALP",
+      "margin_pct": 14.989,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 64.989
+    },
+    {
+      "district": "Liverpool",
+      "formal_votes": 48065,
+      "primaries": [
+        {
+          "name": "KALIYANDA Charishma",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22681,
+          "pct": 47.1882
+        },
+        {
+          "name": "AMMOUN Richard",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 16409,
+          "pct": 34.1392
+        },
+        {
+          "name": "ANDJELKOVIC Milomir (Michael)",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3508,
+          "pct": 7.2985
+        },
+        {
+          "name": "CROFT Amy",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3039,
+          "pct": 6.3227
+        },
+        {
+          "name": "HANCOCK Gabriel",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1446,
+          "pct": 3.0084
+        },
+        {
+          "name": "HARRIS Linda",
+          "party_raw": "",
+          "party": "IND",
+          "votes": 982,
+          "pct": 2.0431
+        }
+      ],
+      "tcp": [
+        {
+          "name": "KALIYANDA Charishma",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24913,
+          "pct": 58.3497
+        },
+        {
+          "name": "AMMOUN Richard",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17783,
+          "pct": 41.6503
+        }
+      ],
+      "tcp_total_votes": 42696,
+      "winner_name": "KALIYANDA Charishma",
+      "winner_party": "ALP",
+      "margin_pct": 8.3497,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 58.3497
+    },
+    {
+      "district": "Londonderry",
+      "formal_votes": 51725,
+      "primaries": [
+        {
+          "name": "CAR Prue",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28079,
+          "pct": 54.2852
+        },
+        {
+          "name": "TALAKOLA Snigdha (Samantha)",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 15525,
+          "pct": 30.0145
+        },
+        {
+          "name": "TESTER Luke",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 4228,
+          "pct": 8.174
+        },
+        {
+          "name": "MAURICE David",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2611,
+          "pct": 5.0478
+        },
+        {
+          "name": "BOWEN David",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1282,
+          "pct": 2.4785
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CAR Prue",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30145,
+          "pct": 63.7194
+        },
+        {
+          "name": "TALAKOLA Snigdha (Samantha)",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17164,
+          "pct": 36.2806
+        }
+      ],
+      "tcp_total_votes": 47309,
+      "winner_name": "CAR Prue",
+      "winner_party": "ALP",
+      "margin_pct": 13.7194,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 63.7194
+    },
+    {
+      "district": "Macquarie Fields",
+      "formal_votes": 49194,
+      "primaries": [
+        {
+          "name": "CHANTHIVONG Anoulack",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28089,
+          "pct": 57.0984
+        },
+        {
+          "name": "CHOWDHURY Khairul",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10682,
+          "pct": 21.714
+        },
+        {
+          "name": "NOIOSI Gemma",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 4122,
+          "pct": 8.3791
+        },
+        {
+          "name": "LEE Seamus",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2349,
+          "pct": 4.775
+        },
+        {
+          "name": "WILSON Donna",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 2346,
+          "pct": 4.7689
+        },
+        {
+          "name": "CLARK Michael",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1606,
+          "pct": 3.2646
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CHANTHIVONG Anoulack",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30468,
+          "pct": 69.8663
+        },
+        {
+          "name": "CHOWDHURY Khairul",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13141,
+          "pct": 30.1337
+        }
+      ],
+      "tcp_total_votes": 43609,
+      "winner_name": "CHANTHIVONG Anoulack",
+      "winner_party": "ALP",
+      "margin_pct": 19.8663,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 69.8663
+    },
+    {
+      "district": "Maitland",
+      "formal_votes": 51633,
+      "primaries": [
+        {
+          "name": "AITCHISON Jenny",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 26792,
+          "pct": 51.8893
+        },
+        {
+          "name": "COOPER Michael",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11745,
+          "pct": 22.7471
+        },
+        {
+          "name": "TURNER Neil",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 4404,
+          "pct": 8.5294
+        },
+        {
+          "name": "KNOX Campbell",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3725,
+          "pct": 7.2144
+        },
+        {
+          "name": "DRYDEN Daniel",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2906,
+          "pct": 5.6282
+        },
+        {
+          "name": "LEE Alex",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1200,
+          "pct": 2.3241
+        },
+        {
+          "name": "FERGUSON Sam",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 861,
+          "pct": 1.6675
+        }
+      ],
+      "tcp": [
+        {
+          "name": "AITCHISON Jenny",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30647,
+          "pct": 68.6245
+        },
+        {
+          "name": "COOPER Michael",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 14012,
+          "pct": 31.3755
+        }
+      ],
+      "tcp_total_votes": 44659,
+      "winner_name": "AITCHISON Jenny",
+      "winner_party": "ALP",
+      "margin_pct": 18.6245,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 68.6245
+    },
+    {
+      "district": "Manly",
+      "formal_votes": 52825,
+      "primaries": [
+        {
+          "name": "GRIFFIN James",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23764,
+          "pct": 44.9863
+        },
+        {
+          "name": "HACKMAN Joeline",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 14365,
+          "pct": 27.1936
+        },
+        {
+          "name": "THATCHER Jasper",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 6794,
+          "pct": 12.8613
+        },
+        {
+          "name": "LE ROUX Terry",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4734,
+          "pct": 8.9617
+        },
+        {
+          "name": "ALTMAN Phillip",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1395,
+          "pct": 2.6408
+        },
+        {
+          "name": "MASON Bailey",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1062,
+          "pct": 2.0104
+        },
+        {
+          "name": "PALETTO Emanuele",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 711,
+          "pct": 1.346
+        }
+      ],
+      "tcp": [
+        {
+          "name": "GRIFFIN James",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25541,
+          "pct": 54.8467
+        },
+        {
+          "name": "HACKMAN Joeline",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 21027,
+          "pct": 45.1533
+        }
+      ],
+      "tcp_total_votes": 46568,
+      "winner_name": "GRIFFIN James",
+      "winner_party": "LIB",
+      "margin_pct": 4.8467,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Maroubra",
+      "formal_votes": 49789,
+      "primaries": [
+        {
+          "name": "DALEY Michael",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27076,
+          "pct": 54.3815
+        },
+        {
+          "name": "BURST Bill",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13378,
+          "pct": 26.8694
+        },
+        {
+          "name": "CHAPPLE Kym",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5835,
+          "pct": 11.7195
+        },
+        {
+          "name": "AGUILAR Roderick",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 1554,
+          "pct": 3.1212
+        },
+        {
+          "name": "WILLIAMSON Holly",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1096,
+          "pct": 2.2013
+        },
+        {
+          "name": "ISENHEIM Monique",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 850,
+          "pct": 1.7072
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DALEY Michael",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 31677,
+          "pct": 68.7077
+        },
+        {
+          "name": "BURST Bill",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 14427,
+          "pct": 31.2923
+        }
+      ],
+      "tcp_total_votes": 46104,
+      "winner_name": "DALEY Michael",
+      "winner_party": "ALP",
+      "margin_pct": 18.7077,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 68.7077
+    },
+    {
+      "district": "Miranda",
+      "formal_votes": 52864,
+      "primaries": [
+        {
+          "name": "PETINOS Eleni",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 24017,
+          "pct": 45.4317
+        },
+        {
+          "name": "EARLE Simon",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19781,
+          "pct": 37.4187
+        },
+        {
+          "name": "MOORE Martin",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3842,
+          "pct": 7.2677
+        },
+        {
+          "name": "CAMERON Gaye",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2712,
+          "pct": 5.1301
+        },
+        {
+          "name": "HUGHES Nick",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2512,
+          "pct": 4.7518
+        }
+      ],
+      "tcp": [
+        {
+          "name": "PETINOS Eleni",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25503,
+          "pct": 52.3493
+        },
+        {
+          "name": "EARLE Simon",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23214,
+          "pct": 47.6507
+        }
+      ],
+      "tcp_total_votes": 48717,
+      "winner_name": "PETINOS Eleni",
+      "winner_party": "LIB",
+      "margin_pct": 2.3493,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 47.6507
+    },
+    {
+      "district": "Monaro",
+      "formal_votes": 50856,
+      "primaries": [
+        {
+          "name": "OVERALL Nichole",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 19890,
+          "pct": 39.1104
+        },
+        {
+          "name": "WHAN Steven",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19401,
+          "pct": 38.1489
+        },
+        {
+          "name": "GOLDIE Jenny",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3924,
+          "pct": 7.7159
+        },
+        {
+          "name": "PRYOR Chris",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3077,
+          "pct": 6.0504
+        },
+        {
+          "name": "THALER Andrew",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1855,
+          "pct": 3.6476
+        },
+        {
+          "name": "TANSON Josie",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1722,
+          "pct": 3.386
+        },
+        {
+          "name": "HOLGATE James",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 987,
+          "pct": 1.9408
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WHAN Steven",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23757,
+          "pct": 52.2902
+        },
+        {
+          "name": "OVERALL Nichole",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 21676,
+          "pct": 47.7098
+        }
+      ],
+      "tcp_total_votes": 45433,
+      "winner_name": "WHAN Steven",
+      "winner_party": "ALP",
+      "margin_pct": 2.2902,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 52.2902
+    },
+    {
+      "district": "Mount Druitt",
+      "formal_votes": 48746,
+      "primaries": [
+        {
+          "name": "ATALLA Edmond",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29710,
+          "pct": 60.9486
+        },
+        {
+          "name": "SUNIL JAYADEVAN Kandathil",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11470,
+          "pct": 23.5301
+        },
+        {
+          "name": "MORSHED Asm",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4173,
+          "pct": 8.5607
+        },
+        {
+          "name": "DUDAS Andrew",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 3393,
+          "pct": 6.9606
+        }
+      ],
+      "tcp": [
+        {
+          "name": "ATALLA Edmond",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 32606,
+          "pct": 72.3918
+        },
+        {
+          "name": "SUNIL JAYADEVAN Kandathil",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12435,
+          "pct": 27.6082
+        }
+      ],
+      "tcp_total_votes": 45041,
+      "winner_name": "ATALLA Edmond",
+      "winner_party": "ALP",
+      "margin_pct": 22.3918,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 72.3918
+    },
+    {
+      "district": "Murray",
+      "formal_votes": 49415,
+      "primaries": [
+        {
+          "name": "DALTON Helen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 24824,
+          "pct": 50.2358
+        },
+        {
+          "name": "BETTS Peta",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 12974,
+          "pct": 26.2552
+        },
+        {
+          "name": "BULJUBASIC Mirsad (Max)",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 4124,
+          "pct": 8.3456
+        },
+        {
+          "name": "GREGORY Desiree",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 2369,
+          "pct": 4.7941
+        },
+        {
+          "name": "CARLE Adrian",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1840,
+          "pct": 3.7236
+        },
+        {
+          "name": "LANDINI David",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1207,
+          "pct": 2.4426
+        },
+        {
+          "name": "KING Amelia",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 913,
+          "pct": 1.8476
+        },
+        {
+          "name": "FARRELL Kevin",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 446,
+          "pct": 0.9026
+        },
+        {
+          "name": "FLORANCE Michael",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 404,
+          "pct": 0.8176
+        },
+        {
+          "name": "ADAMSON Greg",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 314,
+          "pct": 0.6354
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DALTON Helen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 27260,
+          "pct": 66.0128
+        },
+        {
+          "name": "BETTS Peta",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 14035,
+          "pct": 33.9872
+        }
+      ],
+      "tcp_total_votes": 41295,
+      "winner_name": "DALTON Helen",
+      "winner_party": "IND",
+      "margin_pct": 16.0128,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Myall Lakes",
+      "formal_votes": 52686,
+      "primaries": [
+        {
+          "name": "THOMPSON Tanya",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 24809,
+          "pct": 47.0884
+        },
+        {
+          "name": "BENDALL Jason",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 9567,
+          "pct": 18.1585
+        },
+        {
+          "name": "VANSTONE Mark",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 9460,
+          "pct": 17.9554
+        },
+        {
+          "name": "MANLEY Keys",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 4747,
+          "pct": 9.01
+        },
+        {
+          "name": "SPENCE Eleanor",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2843,
+          "pct": 5.3961
+        },
+        {
+          "name": "McDONALD-PRITCHARD Maree",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1260,
+          "pct": 2.3915
+        }
+      ],
+      "tcp": [
+        {
+          "name": "THOMPSON Tanya",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 28362,
+          "pct": 65.8158
+        },
+        {
+          "name": "VANSTONE Mark",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 14731,
+          "pct": 34.1842
+        }
+      ],
+      "tcp_total_votes": 43093,
+      "winner_name": "THOMPSON Tanya",
+      "winner_party": "NAT",
+      "margin_pct": 15.8158,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 34.1842
+    },
+    {
+      "district": "Newcastle",
+      "formal_votes": 50736,
+      "primaries": [
+        {
+          "name": "CRAKANTHORP Tim",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25078,
+          "pct": 49.4284
+        },
+        {
+          "name": "TRIEBSEES Thomas",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11348,
+          "pct": 22.3668
+        },
+        {
+          "name": "MACKENZIE John",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 9487,
+          "pct": 18.6988
+        },
+        {
+          "name": "CLAYDON Tim",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 3042,
+          "pct": 5.9957
+        },
+        {
+          "name": "TAYLOR Freya",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1195,
+          "pct": 2.3553
+        },
+        {
+          "name": "LEKA Niko",
+          "party_raw": "Socialist Alliance",
+          "party": "OTH",
+          "votes": 586,
+          "pct": 1.155
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CRAKANTHORP Tim",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 33422,
+          "pct": 72.5902
+        },
+        {
+          "name": "TRIEBSEES Thomas",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12620,
+          "pct": 27.4098
+        }
+      ],
+      "tcp_total_votes": 46042,
+      "winner_name": "CRAKANTHORP Tim",
+      "winner_party": "ALP",
+      "margin_pct": 22.5902,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 72.5902
+    },
+    {
+      "district": "Newtown",
+      "formal_votes": 49502,
+      "primaries": [
+        {
+          "name": "LEONG Jenny",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 26758,
+          "pct": 54.0544
+        },
+        {
+          "name": "HETHERINGTON David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 15104,
+          "pct": 30.5119
+        },
+        {
+          "name": "DOUSKOU Fiona",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 6365,
+          "pct": 12.8581
+        },
+        {
+          "name": "THOMAS Christopher",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1275,
+          "pct": 2.5757
+        }
+      ],
+      "tcp": [
+        {
+          "name": "LEONG Jenny",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 28015,
+          "pct": 62.1051
+        },
+        {
+          "name": "HETHERINGTON David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 17094,
+          "pct": 37.8949
+        }
+      ],
+      "tcp_total_votes": 45109,
+      "winner_name": "LEONG Jenny",
+      "winner_party": "GRN",
+      "margin_pct": 12.1051,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "North Shore",
+      "formal_votes": 48177,
+      "primaries": [
+        {
+          "name": "WILSON Felicity",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 21308,
+          "pct": 44.2286
+        },
+        {
+          "name": "CONWAY Helen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 10527,
+          "pct": 21.8507
+        },
+        {
+          "name": "SANTER Godfrey",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 8239,
+          "pct": 17.1015
+        },
+        {
+          "name": "MULLAN James",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5305,
+          "pct": 11.0115
+        },
+        {
+          "name": "WALKER Victoria",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1107,
+          "pct": 2.2978
+        },
+        {
+          "name": "COMMINS Lachlan",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 901,
+          "pct": 1.8702
+        },
+        {
+          "name": "ANTARES Michael",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 790,
+          "pct": 1.6398
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WILSON Felicity",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23040,
+          "pct": 55.6939
+        },
+        {
+          "name": "CONWAY Helen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 18329,
+          "pct": 44.3061
+        }
+      ],
+      "tcp_total_votes": 41369,
+      "winner_name": "WILSON Felicity",
+      "winner_party": "LIB",
+      "margin_pct": 5.6939,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Northern Tablelands",
+      "formal_votes": 49655,
+      "primaries": [
+        {
+          "name": "MARSHALL Adam",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 35575,
+          "pct": 71.6443
+        },
+        {
+          "name": "LANGENBERG Yvonne",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 5045,
+          "pct": 10.1601
+        },
+        {
+          "name": "O'HARA Elizabeth",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2369,
+          "pct": 4.7709
+        },
+        {
+          "name": "HAY Michael",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 2239,
+          "pct": 4.5091
+        },
+        {
+          "name": "O'LOGHLIN Peter",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1148,
+          "pct": 2.312
+        },
+        {
+          "name": "WOOD Darshan (Billy)",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 980,
+          "pct": 1.9736
+        },
+        {
+          "name": "HAMMOND Margaret",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 783,
+          "pct": 1.5769
+        },
+        {
+          "name": "CROWE Alan",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 595,
+          "pct": 1.1983
+        },
+        {
+          "name": "LEDGER Natasha",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 496,
+          "pct": 0.9989
+        },
+        {
+          "name": "HAMPTON Gary",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 425,
+          "pct": 0.8559
+        }
+      ],
+      "tcp": [
+        {
+          "name": "MARSHALL Adam",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 37654,
+          "pct": 83.8451
+        },
+        {
+          "name": "LANGENBERG Yvonne",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 7255,
+          "pct": 16.1549
+        }
+      ],
+      "tcp_total_votes": 44909,
+      "winner_name": "MARSHALL Adam",
+      "winner_party": "NAT",
+      "margin_pct": 33.8451,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 16.1549
+    },
+    {
+      "district": "Oatley",
+      "formal_votes": 50196,
+      "primaries": [
+        {
+          "name": "COURE Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 22877,
+          "pct": 45.5753
+        },
+        {
+          "name": "AMBIHAIPAHAR Ash",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19851,
+          "pct": 39.547
+        },
+        {
+          "name": "VANDIJK Taylor",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3101,
+          "pct": 6.1778
+        },
+        {
+          "name": "MORT Natalie",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2677,
+          "pct": 5.3331
+        },
+        {
+          "name": "HUNT Glenn",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1690,
+          "pct": 3.3668
+        }
+      ],
+      "tcp": [
+        {
+          "name": "COURE Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23959,
+          "pct": 50.7993
+        },
+        {
+          "name": "AMBIHAIPAHAR Ash",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23205,
+          "pct": 49.2007
+        }
+      ],
+      "tcp_total_votes": 47164,
+      "winner_name": "COURE Mark",
+      "winner_party": "LIB",
+      "margin_pct": 0.7993,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 49.2007
+    },
+    {
+      "district": "Orange",
+      "formal_votes": 50518,
+      "primaries": [
+        {
+          "name": "DONATO Philip",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 26815,
+          "pct": 53.0801
+        },
+        {
+          "name": "MILETO Tony",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 11123,
+          "pct": 22.0179
+        },
+        {
+          "name": "DUNN Heather",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 4939,
+          "pct": 9.7767
+        },
+        {
+          "name": "KELLY Aaron",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 2752,
+          "pct": 5.4476
+        },
+        {
+          "name": "MALLARD David",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2149,
+          "pct": 4.2539
+        },
+        {
+          "name": "HOLT Patricia",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1601,
+          "pct": 3.1692
+        },
+        {
+          "name": "BATE George",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 785,
+          "pct": 1.5539
+        },
+        {
+          "name": "BRAMLEY Gillian",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 354,
+          "pct": 0.7007
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DONATO Philip",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 31212,
+          "pct": 71.8558
+        },
+        {
+          "name": "MILETO Tony",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 12225,
+          "pct": 28.1442
+        }
+      ],
+      "tcp_total_votes": 43437,
+      "winner_name": "DONATO Philip",
+      "winner_party": "IND",
+      "margin_pct": 21.8558,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Oxley",
+      "formal_votes": 52608,
+      "primaries": [
+        {
+          "name": "KEMP Michael",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 24987,
+          "pct": 47.4966
+        },
+        {
+          "name": "VIGORS Gregory",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 9899,
+          "pct": 18.8165
+        },
+        {
+          "name": "KING Dominic",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 7420,
+          "pct": 14.1043
+        },
+        {
+          "name": "MATHEW Megan",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 4708,
+          "pct": 8.9492
+        },
+        {
+          "name": "FAIRHALL Joshua",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 2878,
+          "pct": 5.4707
+        },
+        {
+          "name": "DRAIN Bianca",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1400,
+          "pct": 2.6612
+        },
+        {
+          "name": "IRWIN Troy",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1316,
+          "pct": 2.5015
+        }
+      ],
+      "tcp": [
+        {
+          "name": "KEMP Michael",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 27132,
+          "pct": 62.8361
+        },
+        {
+          "name": "VIGORS Gregory",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 16047,
+          "pct": 37.1639
+        }
+      ],
+      "tcp_total_votes": 43179,
+      "winner_name": "KEMP Michael",
+      "winner_party": "NAT",
+      "margin_pct": 12.8361,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 37.1639
+    },
+    {
+      "district": "Parramatta",
+      "formal_votes": 48281,
+      "primaries": [
+        {
+          "name": "DAVIS Donna",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22704,
+          "pct": 47.0247
+        },
+        {
+          "name": "MULLENS Katie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17152,
+          "pct": 35.5254
+        },
+        {
+          "name": "HAMMOND Ben",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4852,
+          "pct": 10.0495
+        },
+        {
+          "name": "SINGH Mritunjay",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 2464,
+          "pct": 5.1035
+        },
+        {
+          "name": "MOLL David",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1109,
+          "pct": 2.297
+        }
+      ],
+      "tcp": [
+        {
+          "name": "DAVIS Donna",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 26355,
+          "pct": 58.5537
+        },
+        {
+          "name": "MULLENS Katie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 18655,
+          "pct": 41.4463
+        }
+      ],
+      "tcp_total_votes": 45010,
+      "winner_name": "DAVIS Donna",
+      "winner_party": "ALP",
+      "margin_pct": 8.5537,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 58.5537
+    },
+    {
+      "district": "Penrith",
+      "formal_votes": 50344,
+      "primaries": [
+        {
+          "name": "AYRES Stuart",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 19266,
+          "pct": 38.2687
+        },
+        {
+          "name": "McKEOWN Karen",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19262,
+          "pct": 38.2608
+        },
+        {
+          "name": "McWILLIAMS Belinda",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 4122,
+          "pct": 8.1877
+        },
+        {
+          "name": "TOUSSI Fatemeh (Minoo)",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2643,
+          "pct": 5.2499
+        },
+        {
+          "name": "PATEMAN Timothy",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2467,
+          "pct": 4.9003
+        },
+        {
+          "name": "BLAZI Vanessa",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1840,
+          "pct": 3.6549
+        },
+        {
+          "name": "BROWN Geoff",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 744,
+          "pct": 1.4778
+        }
+      ],
+      "tcp": [
+        {
+          "name": "McKEOWN Karen",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22661,
+          "pct": 51.6349
+        },
+        {
+          "name": "AYRES Stuart",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 21226,
+          "pct": 48.3651
+        }
+      ],
+      "tcp_total_votes": 43887,
+      "winner_name": "McKEOWN Karen",
+      "winner_party": "ALP",
+      "margin_pct": 1.6349,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 51.6349
+    },
+    {
+      "district": "Pittwater",
+      "formal_votes": 49511,
+      "primaries": [
+        {
+          "name": "AMON Roderick (Rory)",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 22137,
+          "pct": 44.7113
+        },
+        {
+          "name": "SCRUBY Jacqui",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 17754,
+          "pct": 35.8587
+        },
+        {
+          "name": "QUINN Jeffrey",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 5039,
+          "pct": 10.1775
+        },
+        {
+          "name": "GREEN Hilary",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3386,
+          "pct": 6.8389
+        },
+        {
+          "name": "LAW Craig",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1195,
+          "pct": 2.4136
+        }
+      ],
+      "tcp": [
+        {
+          "name": "AMON Roderick (Rory)",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23365,
+          "pct": 50.6569
+        },
+        {
+          "name": "SCRUBY Jacqui",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 22759,
+          "pct": 49.3431
+        }
+      ],
+      "tcp_total_votes": 46124,
+      "winner_name": "AMON Roderick (Rory)",
+      "winner_party": "LIB",
+      "margin_pct": 0.6569,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Port Macquarie",
+      "formal_votes": 53330,
+      "primaries": [
+        {
+          "name": "WILLIAMS Leslie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 21044,
+          "pct": 39.46
+        },
+        {
+          "name": "PINSON Peta",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 13675,
+          "pct": 25.6422
+        },
+        {
+          "name": "McMULLEN Keith",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10265,
+          "pct": 19.2481
+        },
+        {
+          "name": "WATSON Stuart",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3473,
+          "pct": 6.5123
+        },
+        {
+          "name": "MCMAHON Vivian",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2212,
+          "pct": 4.1478
+        },
+        {
+          "name": "MOGOROVICH Silvia",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 1229,
+          "pct": 2.3045
+        },
+        {
+          "name": "COLEMAN Edward",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 809,
+          "pct": 1.517
+        },
+        {
+          "name": "READ Benjamin",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 623,
+          "pct": 1.1682
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WILLIAMS Leslie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25372,
+          "pct": 60.7698
+        },
+        {
+          "name": "PINSON Peta",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 16379,
+          "pct": 39.2302
+        }
+      ],
+      "tcp_total_votes": 41751,
+      "winner_name": "WILLIAMS Leslie",
+      "winner_party": "LIB",
+      "margin_pct": 10.7698,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Port Stephens",
+      "formal_votes": 52161,
+      "primaries": [
+        {
+          "name": "WASHINGTON Kate",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27957,
+          "pct": 53.5975
+        },
+        {
+          "name": "ERRINGTON Nathan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11883,
+          "pct": 22.7814
+        },
+        {
+          "name": "WATSON Mark",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 6720,
+          "pct": 12.8832
+        },
+        {
+          "name": "JENSEN Jordan",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2511,
+          "pct": 4.8139
+        },
+        {
+          "name": "BUCKMASTER Michelle",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1569,
+          "pct": 3.008
+        },
+        {
+          "name": "KETAS Angela",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 769,
+          "pct": 1.4743
+        },
+        {
+          "name": "JELFS Beverley",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 752,
+          "pct": 1.4417
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WASHINGTON Kate",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30777,
+          "pct": 69.0238
+        },
+        {
+          "name": "ERRINGTON Nathan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13812,
+          "pct": 30.9762
+        }
+      ],
+      "tcp_total_votes": 44589,
+      "winner_name": "WASHINGTON Kate",
+      "winner_party": "ALP",
+      "margin_pct": 19.0238,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 69.0238
+    },
+    {
+      "district": "Prospect",
+      "formal_votes": 49699,
+      "primaries": [
+        {
+          "name": "McDERMOTT Hugh",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24519,
+          "pct": 49.335
+        },
+        {
+          "name": "BIAG Kalvin",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17903,
+          "pct": 36.0229
+        },
+        {
+          "name": "SELVENTHIRAN Sujan",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3610,
+          "pct": 7.2637
+        },
+        {
+          "name": "SHAFER Peter",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1892,
+          "pct": 3.8069
+        },
+        {
+          "name": "WALSH Emily",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1775,
+          "pct": 3.5715
+        }
+      ],
+      "tcp": [
+        {
+          "name": "McDERMOTT Hugh",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27175,
+          "pct": 58.6781
+        },
+        {
+          "name": "BIAG Kalvin",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 19137,
+          "pct": 41.3219
+        }
+      ],
+      "tcp_total_votes": 46312,
+      "winner_name": "McDERMOTT Hugh",
+      "winner_party": "ALP",
+      "margin_pct": 8.6781,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 58.6781
+    },
+    {
+      "district": "Riverstone",
+      "formal_votes": 55575,
+      "primaries": [
+        {
+          "name": "KIRBY Warren",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24580,
+          "pct": 44.2285
+        },
+        {
+          "name": "KUMAR Mohit",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 22167,
+          "pct": 39.8866
+        },
+        {
+          "name": "VAIL Rob",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3969,
+          "pct": 7.1417
+        },
+        {
+          "name": "BELCASTRO Anthony",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 1816,
+          "pct": 3.2677
+        },
+        {
+          "name": "PONNAMBALAM Tabitha",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 1761,
+          "pct": 3.1687
+        },
+        {
+          "name": "HORAN Tim",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1282,
+          "pct": 2.3068
+        }
+      ],
+      "tcp": [
+        {
+          "name": "KIRBY Warren",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27662,
+          "pct": 53.7022
+        },
+        {
+          "name": "KUMAR Mohit",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23848,
+          "pct": 46.2978
+        }
+      ],
+      "tcp_total_votes": 51510,
+      "winner_name": "KIRBY Warren",
+      "winner_party": "ALP",
+      "margin_pct": 3.7022,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 53.7022
+    },
+    {
+      "district": "Rockdale",
+      "formal_votes": 47071,
+      "primaries": [
+        {
+          "name": "KAMPER Steve",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24893,
+          "pct": 52.8839
+        },
+        {
+          "name": "RANA Muhammad",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 13942,
+          "pct": 29.6191
+        },
+        {
+          "name": "STRONG Peter",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5109,
+          "pct": 10.8538
+        },
+        {
+          "name": "MORRIS James",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 3127,
+          "pct": 6.6432
+        }
+      ],
+      "tcp": [
+        {
+          "name": "KAMPER Steve",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28468,
+          "pct": 65.3625
+        },
+        {
+          "name": "RANA Muhammad",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 15086,
+          "pct": 34.6375
+        }
+      ],
+      "tcp_total_votes": 43554,
+      "winner_name": "KAMPER Steve",
+      "winner_party": "ALP",
+      "margin_pct": 15.3625,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 65.3625
+    },
+    {
+      "district": "Ryde",
+      "formal_votes": 53840,
+      "primaries": [
+        {
+          "name": "LANE Jordan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 24383,
+          "pct": 45.2879
+        },
+        {
+          "name": "HOWISON Lyndal",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 21004,
+          "pct": 39.0119
+        },
+        {
+          "name": "EDINGTON Sophie",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5772,
+          "pct": 10.7207
+        },
+        {
+          "name": "JELFS Bradley",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1357,
+          "pct": 2.5204
+        },
+        {
+          "name": "DEVINE Barry",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 1324,
+          "pct": 2.4591
+        }
+      ],
+      "tcp": [
+        {
+          "name": "LANE Jordan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25431,
+          "pct": 50.0531
+        },
+        {
+          "name": "HOWISON Lyndal",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25377,
+          "pct": 49.9469
+        }
+      ],
+      "tcp_total_votes": 50808,
+      "winner_name": "LANE Jordan",
+      "winner_party": "LIB",
+      "margin_pct": 0.0531,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 49.9469
+    },
+    {
+      "district": "Shellharbour",
+      "formal_votes": 52395,
+      "primaries": [
+        {
+          "name": "WATSON Anna",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 26418,
+          "pct": 50.4208
+        },
+        {
+          "name": "HOMER Chris",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 10656,
+          "pct": 20.3378
+        },
+        {
+          "name": "BARNES Mikayla",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 7006,
+          "pct": 13.3715
+        },
+        {
+          "name": "DIXON Jamie",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3189,
+          "pct": 6.0865
+        },
+        {
+          "name": "WILLMOTT Mia",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2246,
+          "pct": 4.2867
+        },
+        {
+          "name": "GRANATA Rita",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1574,
+          "pct": 3.0041
+        },
+        {
+          "name": "DAVIS Kenneth",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1306,
+          "pct": 2.4926
+        }
+      ],
+      "tcp": [
+        {
+          "name": "WATSON Anna",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 29403,
+          "pct": 67.1409
+        },
+        {
+          "name": "HOMER Chris",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 14390,
+          "pct": 32.8591
+        }
+      ],
+      "tcp_total_votes": 43793,
+      "winner_name": "WATSON Anna",
+      "winner_party": "ALP",
+      "margin_pct": 17.1409,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "South Coast",
+      "formal_votes": 51285,
+      "primaries": [
+        {
+          "name": "SIKORA Luke",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17806,
+          "pct": 34.7197
+        },
+        {
+          "name": "BUTLER Liza",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 17414,
+          "pct": 33.9553
+        },
+        {
+          "name": "FINDLEY Amanda",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 8021,
+          "pct": 15.6401
+        },
+        {
+          "name": "KORTEN Robert",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3996,
+          "pct": 7.7918
+        },
+        {
+          "name": "DIGIGLIO Nina",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 3284,
+          "pct": 6.4034
+        },
+        {
+          "name": "BUFFIER Deanna",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 764,
+          "pct": 1.4897
+        }
+      ],
+      "tcp": [
+        {
+          "name": "BUTLER Liza",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23068,
+          "pct": 53.7691
+        },
+        {
+          "name": "SIKORA Luke",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 19834,
+          "pct": 46.2309
+        }
+      ],
+      "tcp_total_votes": 42902,
+      "winner_name": "BUTLER Liza",
+      "winner_party": "ALP",
+      "margin_pct": 3.7691,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 53.7691
+    },
+    {
+      "district": "Strathfield",
+      "formal_votes": 50618,
+      "primaries": [
+        {
+          "name": "LI Jason Yat-Sen",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 26249,
+          "pct": 51.857
+        },
+        {
+          "name": "BALADI John-Paul",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 16775,
+          "pct": 33.1404
+        },
+        {
+          "name": "BUCKLEY Courtney",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4749,
+          "pct": 9.382
+        },
+        {
+          "name": "CROCKER Wally",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1588,
+          "pct": 3.1372
+        },
+        {
+          "name": "SAIDI Maurie",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1257,
+          "pct": 2.4833
+        }
+      ],
+      "tcp": [
+        {
+          "name": "LI Jason Yat-Sen",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30228,
+          "pct": 63.0472
+        },
+        {
+          "name": "BALADI John-Paul",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17717,
+          "pct": 36.9528
+        }
+      ],
+      "tcp_total_votes": 47945,
+      "winner_name": "LI Jason Yat-Sen",
+      "winner_party": "ALP",
+      "margin_pct": 13.0472,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 63.0472
+    },
+    {
+      "district": "Summer Hill",
+      "formal_votes": 49758,
+      "primaries": [
+        {
+          "name": "HAYLEN Jo",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25922,
+          "pct": 52.0961
+        },
+        {
+          "name": "ANTONIOU Izabella",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 12596,
+          "pct": 25.3145
+        },
+        {
+          "name": "CHENG Bowen",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 8340,
+          "pct": 16.7611
+        },
+        {
+          "name": "HADDAD Sandra",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1567,
+          "pct": 3.1492
+        },
+        {
+          "name": "SWAN Michael",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1333,
+          "pct": 2.679
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HAYLEN Jo",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 28598,
+          "pct": 66.3004
+        },
+        {
+          "name": "ANTONIOU Izabella",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 14536,
+          "pct": 33.6996
+        }
+      ],
+      "tcp_total_votes": 43134,
+      "winner_name": "HAYLEN Jo",
+      "winner_party": "ALP",
+      "margin_pct": 16.3004,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Swansea",
+      "formal_votes": 52167,
+      "primaries": [
+        {
+          "name": "CATLEY Yasmin",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27943,
+          "pct": 53.5645
+        },
+        {
+          "name": "ANDERSON Megan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 14590,
+          "pct": 27.9679
+        },
+        {
+          "name": "FOORD Heather",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4463,
+          "pct": 8.5552
+        },
+        {
+          "name": "ELLIS Alan",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 3253,
+          "pct": 6.2357
+        },
+        {
+          "name": "JACKSON Paul",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1918,
+          "pct": 3.6767
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CATLEY Yasmin",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 30972,
+          "pct": 65.4481
+        },
+        {
+          "name": "ANDERSON Megan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 16351,
+          "pct": 34.5519
+        }
+      ],
+      "tcp_total_votes": 47323,
+      "winner_name": "CATLEY Yasmin",
+      "winner_party": "ALP",
+      "margin_pct": 15.4481,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 65.4481
+    },
+    {
+      "district": "Sydney",
+      "formal_votes": 48740,
+      "primaries": [
+        {
+          "name": "GREENWICH Alex",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 20025,
+          "pct": 41.0854
+        },
+        {
+          "name": "STANTON Phyllisse",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11219,
+          "pct": 23.0181
+        },
+        {
+          "name": "TITO Skye",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10575,
+          "pct": 21.6968
+        },
+        {
+          "name": "WARD Nick",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5949,
+          "pct": 12.2056
+        },
+        {
+          "name": "WHITTON Mark",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 972,
+          "pct": 1.9943
+        }
+      ],
+      "tcp": [
+        {
+          "name": "GREENWICH Alex",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 26600,
+          "pct": 65.645
+        },
+        {
+          "name": "TITO Skye",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 13921,
+          "pct": 34.355
+        }
+      ],
+      "tcp_total_votes": 40521,
+      "winner_name": "GREENWICH Alex",
+      "winner_party": "IND",
+      "margin_pct": 15.645,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Tamworth",
+      "formal_votes": 52875,
+      "primaries": [
+        {
+          "name": "ANDERSON Kevin",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 27333,
+          "pct": 51.6936
+        },
+        {
+          "name": "RODDA Mark",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 10418,
+          "pct": 19.7031
+        },
+        {
+          "name": "McGRATH Kate",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 6864,
+          "pct": 12.9816
+        },
+        {
+          "name": "SCANLAN Matthew",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3705,
+          "pct": 7.0071
+        },
+        {
+          "name": "BROOKE Ryan",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 1786,
+          "pct": 3.3778
+        },
+        {
+          "name": "RAYE Sue",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 1554,
+          "pct": 2.939
+        },
+        {
+          "name": "McCREDIE Rebecca",
+          "party_raw": "Informed Medical Options Party (IMOP)",
+          "party": "OTH",
+          "votes": 887,
+          "pct": 1.6775
+        },
+        {
+          "name": "DRAIN Colin",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 328,
+          "pct": 0.6203
+        }
+      ],
+      "tcp": [
+        {
+          "name": "ANDERSON Kevin",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 29998,
+          "pct": 65.7865
+        },
+        {
+          "name": "RODDA Mark",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 15601,
+          "pct": 34.2135
+        }
+      ],
+      "tcp_total_votes": 45599,
+      "winner_name": "ANDERSON Kevin",
+      "winner_party": "NAT",
+      "margin_pct": 15.7865,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Terrigal",
+      "formal_votes": 50470,
+      "primaries": [
+        {
+          "name": "CROUCH Adam",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23507,
+          "pct": 46.5762
+        },
+        {
+          "name": "BOUGHTON Sam",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19703,
+          "pct": 39.039
+        },
+        {
+          "name": "da SILVA Imogen",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4868,
+          "pct": 9.6453
+        },
+        {
+          "name": "RIGG Wayne",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2392,
+          "pct": 4.7394
+        }
+      ],
+      "tcp": [
+        {
+          "name": "CROUCH Adam",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 24467,
+          "pct": 51.2216
+        },
+        {
+          "name": "BOUGHTON Sam",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 23300,
+          "pct": 48.7784
+        }
+      ],
+      "tcp_total_votes": 47767,
+      "winner_name": "CROUCH Adam",
+      "winner_party": "LIB",
+      "margin_pct": 1.2216,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 48.7784
+    },
+    {
+      "district": "The Entrance",
+      "formal_votes": 49191,
+      "primaries": [
+        {
+          "name": "MEHAN David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 22153,
+          "pct": 45.0347
+        },
+        {
+          "name": "BRACKEN Nathan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17433,
+          "pct": 35.4394
+        },
+        {
+          "name": "STEPHENSON Ralph",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4206,
+          "pct": 8.5503
+        },
+        {
+          "name": "LAMB Georgia",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2131,
+          "pct": 4.3321
+        },
+        {
+          "name": "PELAREK Fardin",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1896,
+          "pct": 3.8544
+        },
+        {
+          "name": "LOGAN Bentley",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1372,
+          "pct": 2.7891
+        }
+      ],
+      "tcp": [
+        {
+          "name": "MEHAN David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 25782,
+          "pct": 57.8396
+        },
+        {
+          "name": "BRACKEN Nathan",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 18793,
+          "pct": 42.1604
+        }
+      ],
+      "tcp_total_votes": 44575,
+      "winner_name": "MEHAN David",
+      "winner_party": "ALP",
+      "margin_pct": 7.8396,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 57.8396
+    },
+    {
+      "district": "Tweed",
+      "formal_votes": 46690,
+      "primaries": [
+        {
+          "name": "PROVEST Geoff",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 20494,
+          "pct": 43.8938
+        },
+        {
+          "name": "ELLIOT Craig",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 14425,
+          "pct": 30.8953
+        },
+        {
+          "name": "DENHAM Ciara",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5517,
+          "pct": 11.8162
+        },
+        {
+          "name": "SELAN Marc",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2534,
+          "pct": 5.4273
+        },
+        {
+          "name": "McDONALD Ronald",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2298,
+          "pct": 4.9218
+        },
+        {
+          "name": "HEARDER Susie",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1422,
+          "pct": 3.0456
+        }
+      ],
+      "tcp": [
+        {
+          "name": "PROVEST Geoff",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 22075,
+          "pct": 53.5801
+        },
+        {
+          "name": "ELLIOT Craig",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19125,
+          "pct": 46.4199
+        }
+      ],
+      "tcp_total_votes": 41200,
+      "winner_name": "PROVEST Geoff",
+      "winner_party": "NAT",
+      "margin_pct": 3.5801,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 46.4199
+    },
+    {
+      "district": "Upper Hunter",
+      "formal_votes": 53660,
+      "primaries": [
+        {
+          "name": "LAYZELL Dave",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 19868,
+          "pct": 37.0257
+        },
+        {
+          "name": "WATSON Peree",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 15488,
+          "pct": 28.8632
+        },
+        {
+          "name": "WHITE James",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 6302,
+          "pct": 11.7443
+        },
+        {
+          "name": "McNAMARA Dale",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 5190,
+          "pct": 9.672
+        },
+        {
+          "name": "LONERGAN Tony",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3207,
+          "pct": 5.9765
+        },
+        {
+          "name": "LILLICRAP Tom",
+          "party_raw": "Legalise Cannabis NSW Party",
+          "party": "OTH",
+          "votes": 2743,
+          "pct": 5.1118
+        },
+        {
+          "name": "BLAIR Calum",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 862,
+          "pct": 1.6064
+        }
+      ],
+      "tcp": [
+        {
+          "name": "LAYZELL Dave",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 22964,
+          "pct": 53.7849
+        },
+        {
+          "name": "WATSON Peree",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 19732,
+          "pct": 46.2151
+        }
+      ],
+      "tcp_total_votes": 42696,
+      "winner_name": "LAYZELL Dave",
+      "winner_party": "NAT",
+      "margin_pct": 3.7849,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 46.2151
+    },
+    {
+      "district": "Vaucluse",
+      "formal_votes": 48263,
+      "primaries": [
+        {
+          "name": "SLOANE Kellie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 24184,
+          "pct": 50.1088
+        },
+        {
+          "name": "FREYER Karen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 8236,
+          "pct": 17.0648
+        },
+        {
+          "name": "MERTEN Margaret",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 7336,
+          "pct": 15.2
+        },
+        {
+          "name": "KANAK Dominic WY",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5632,
+          "pct": 11.6694
+        },
+        {
+          "name": "STEVENS Gail",
+          "party_raw": "Liberal Democratic Party",
+          "party": "OTH",
+          "votes": 1166,
+          "pct": 2.4159
+        },
+        {
+          "name": "DUNNE Kay",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 863,
+          "pct": 1.7881
+        },
+        {
+          "name": "CAMERON Edward",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 846,
+          "pct": 1.7529
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SLOANE Kellie",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25763,
+          "pct": 62.8841
+        },
+        {
+          "name": "FREYER Karen",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 15206,
+          "pct": 37.1159
+        }
+      ],
+      "tcp_total_votes": 40969,
+      "winner_name": "SLOANE Kellie",
+      "winner_party": "LIB",
+      "margin_pct": 12.8841,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Wagga Wagga",
+      "formal_votes": 49310,
+      "primaries": [
+        {
+          "name": "McGIRR Joe",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 21783,
+          "pct": 44.1756
+        },
+        {
+          "name": "BENJAMIN Andrianna",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 7267,
+          "pct": 14.7374
+        },
+        {
+          "name": "FOLEY Keryn",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 6729,
+          "pct": 13.6463
+        },
+        {
+          "name": "HAM Julia",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 6526,
+          "pct": 13.2346
+        },
+        {
+          "name": "SMITH Christopher",
+          "party_raw": "Shooters, Fishers and Farmers Party (NSW) Incorporated",
+          "party": "SFF",
+          "votes": 3777,
+          "pct": 7.6597
+        },
+        {
+          "name": "GOODLASS Ray",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2764,
+          "pct": 5.6054
+        },
+        {
+          "name": "GENTLES Raymond",
+          "party_raw": "Public Education Party",
+          "party": "OTH",
+          "votes": 464,
+          "pct": 0.941
+        }
+      ],
+      "tcp": [
+        {
+          "name": "McGIRR Joe",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 28435,
+          "pct": 72.3868
+        },
+        {
+          "name": "BENJAMIN Andrianna",
+          "party_raw": "National Party of Australia - NSW",
+          "party": "NAT",
+          "votes": 10847,
+          "pct": 27.6132
+        }
+      ],
+      "tcp_total_votes": 39282,
+      "winner_name": "McGIRR Joe",
+      "winner_party": "IND",
+      "margin_pct": 22.3868,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Wahroonga",
+      "formal_votes": 52959,
+      "primaries": [
+        {
+          "name": "HENSKENS Alister",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26727,
+          "pct": 50.4673
+        },
+        {
+          "name": "ABEDINI Parsia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 12242,
+          "pct": 23.116
+        },
+        {
+          "name": "DASHWOOD Tim",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 7387,
+          "pct": 13.9485
+        },
+        {
+          "name": "HAYWOOD Kristyn",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 4927,
+          "pct": 9.3034
+        },
+        {
+          "name": "MOLLOY Stephen",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1676,
+          "pct": 3.1647
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HENSKENS Alister",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 28940,
+          "pct": 60.5579
+        },
+        {
+          "name": "ABEDINI Parsia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 18849,
+          "pct": 39.4421
+        }
+      ],
+      "tcp_total_votes": 47789,
+      "winner_name": "HENSKENS Alister",
+      "winner_party": "LIB",
+      "margin_pct": 10.5579,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 39.4421
+    },
+    {
+      "district": "Wakehurst",
+      "formal_votes": 51334,
+      "primaries": [
+        {
+          "name": "WILLIAMS Toby",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 18940,
+          "pct": 36.8956
+        },
+        {
+          "name": "REGAN Michael",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 18430,
+          "pct": 35.9021
+        },
+        {
+          "name": "WRIGHT Sue",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 7617,
+          "pct": 14.8381
+        },
+        {
+          "name": "HRNJAK Ethan",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4000,
+          "pct": 7.7921
+        },
+        {
+          "name": "SORENSEN Susan",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1220,
+          "pct": 2.3766
+        },
+        {
+          "name": "MAWSON Greg",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1127,
+          "pct": 2.1954
+        }
+      ],
+      "tcp": [
+        {
+          "name": "REGAN Michael",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 24589,
+          "pct": 54.4679
+        },
+        {
+          "name": "WILLIAMS Toby",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 20555,
+          "pct": 45.5321
+        }
+      ],
+      "tcp_total_votes": 45144,
+      "winner_name": "REGAN Michael",
+      "winner_party": "IND",
+      "margin_pct": 4.4679,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Wallsend",
+      "formal_votes": 51808,
+      "primaries": [
+        {
+          "name": "HORNERY Sonia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 33127,
+          "pct": 63.9419
+        },
+        {
+          "name": "PULL Callum",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 6988,
+          "pct": 13.4883
+        },
+        {
+          "name": "WATKINS Rebecca",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 5545,
+          "pct": 10.703
+        },
+        {
+          "name": "DI GIROLAMO Pietro",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 3532,
+          "pct": 6.8175
+        },
+        {
+          "name": "NOLAN Anna",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 1088,
+          "pct": 2.1001
+        },
+        {
+          "name": "STARRETT Joshua",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 811,
+          "pct": 1.5654
+        },
+        {
+          "name": "AKERS Paul",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 717,
+          "pct": 1.384
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HORNERY Sonia",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 38043,
+          "pct": 81.7566
+        },
+        {
+          "name": "PULL Callum",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 8489,
+          "pct": 18.2434
+        }
+      ],
+      "tcp_total_votes": 46532,
+      "winner_name": "HORNERY Sonia",
+      "winner_party": "ALP",
+      "margin_pct": 31.7566,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 81.7566
+    },
+    {
+      "district": "Willoughby",
+      "formal_votes": 52830,
+      "primaries": [
+        {
+          "name": "JAMES Tim",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 23032,
+          "pct": 43.5964
+        },
+        {
+          "name": "PENN Larissa",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 14064,
+          "pct": 26.6212
+        },
+        {
+          "name": "GRIFFIN Sarah",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 10577,
+          "pct": 20.0208
+        },
+        {
+          "name": "MCGRATH Edmund",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4190,
+          "pct": 7.9311
+        },
+        {
+          "name": "WANT Michael",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 967,
+          "pct": 1.8304
+        }
+      ],
+      "tcp": [
+        {
+          "name": "JAMES Tim",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 24727,
+          "pct": 52.6062
+        },
+        {
+          "name": "PENN Larissa",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 22277,
+          "pct": 47.3938
+        }
+      ],
+      "tcp_total_votes": 47004,
+      "winner_name": "JAMES Tim",
+      "winner_party": "LIB",
+      "margin_pct": 2.6062,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Winston Hills",
+      "formal_votes": 53212,
+      "primaries": [
+        {
+          "name": "TAYLOR Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 25251,
+          "pct": 47.4536
+        },
+        {
+          "name": "PANDEY Sameer",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 21030,
+          "pct": 39.5212
+        },
+        {
+          "name": "ATKINS Damien",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 4669,
+          "pct": 8.7743
+        },
+        {
+          "name": "CHADSZINOW Anthony",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 2262,
+          "pct": 4.2509
+        }
+      ],
+      "tcp": [
+        {
+          "name": "TAYLOR Mark",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 26203,
+          "pct": 51.801
+        },
+        {
+          "name": "PANDEY Sameer",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24381,
+          "pct": 48.199
+        }
+      ],
+      "tcp_total_votes": 50584,
+      "winner_name": "TAYLOR Mark",
+      "winner_party": "LIB",
+      "margin_pct": 1.801,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 48.199
+    },
+    {
+      "district": "Wollondilly",
+      "formal_votes": 52369,
+      "primaries": [
+        {
+          "name": "SMITH Nathaniel",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 17712,
+          "pct": 33.8215
+        },
+        {
+          "name": "HANNAN Judy",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 13586,
+          "pct": 25.9428
+        },
+        {
+          "name": "BRAIDEN Angus",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 11505,
+          "pct": 21.9691
+        },
+        {
+          "name": "THOMPSON Rebecca",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 6158,
+          "pct": 11.7589
+        },
+        {
+          "name": "WEBSTER Jason",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 2616,
+          "pct": 4.9953
+        },
+        {
+          "name": "HAAG Ildiko",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 792,
+          "pct": 1.5123
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HANNAN Judy",
+          "party_raw": "Independent",
+          "party": "IND",
+          "votes": 21588,
+          "pct": 51.5227
+        },
+        {
+          "name": "SMITH Nathaniel",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 20312,
+          "pct": 48.4773
+        }
+      ],
+      "tcp_total_votes": 41900,
+      "winner_name": "HANNAN Judy",
+      "winner_party": "IND",
+      "margin_pct": 1.5227,
+      "contest": "OTHER",
+      "alp_tcp_pct": null
+    },
+    {
+      "district": "Wollongong",
+      "formal_votes": 49062,
+      "primaries": [
+        {
+          "name": "SCULLY Paul",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27723,
+          "pct": 56.5061
+        },
+        {
+          "name": "JOHNSON Joel",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 10776,
+          "pct": 21.964
+        },
+        {
+          "name": "BLAKEY Cath",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 8216,
+          "pct": 16.7462
+        },
+        {
+          "name": "NELSON Kristen",
+          "party_raw": "Animal Justice Party",
+          "party": "OTH",
+          "votes": 2347,
+          "pct": 4.7837
+        }
+      ],
+      "tcp": [
+        {
+          "name": "SCULLY Paul",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 33962,
+          "pct": 74.333
+        },
+        {
+          "name": "JOHNSON Joel",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 11727,
+          "pct": 25.667
+        }
+      ],
+      "tcp_total_votes": 45689,
+      "winner_name": "SCULLY Paul",
+      "winner_party": "ALP",
+      "margin_pct": 24.333,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 74.333
+    },
+    {
+      "district": "Wyong",
+      "formal_votes": 47046,
+      "primaries": [
+        {
+          "name": "HARRIS David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 24575,
+          "pct": 52.2361
+        },
+        {
+          "name": "SQUIRES Matt",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 9929,
+          "pct": 21.1049
+        },
+        {
+          "name": "STEVENSON Martin",
+          "party_raw": "Pauline Hanson's One Nation",
+          "party": "ONP",
+          "votes": 6850,
+          "pct": 14.5602
+        },
+        {
+          "name": "WILLIAMSON Doug",
+          "party_raw": "The Greens NSW",
+          "party": "GRN",
+          "votes": 3795,
+          "pct": 8.0666
+        },
+        {
+          "name": "NEWBURY Susan",
+          "party_raw": "Sustainable Australia Party - Stop Overdevelopment / Corruption",
+          "party": "OTH",
+          "votes": 1897,
+          "pct": 4.0322
+        }
+      ],
+      "tcp": [
+        {
+          "name": "HARRIS David",
+          "party_raw": "Australian Labor Party (NSW Branch)",
+          "party": "ALP",
+          "votes": 27899,
+          "pct": 69.84
+        },
+        {
+          "name": "SQUIRES Matt",
+          "party_raw": "The Liberal Party of Australia, New South Wales Division",
+          "party": "LIB",
+          "votes": 12048,
+          "pct": 30.16
+        }
+      ],
+      "tcp_total_votes": 39947,
+      "winner_name": "HARRIS David",
+      "winner_party": "ALP",
+      "margin_pct": 19.84,
+      "contest": "ALP_v_COALITION",
+      "alp_tcp_pct": 69.84
+    }
+  ],
+  "statewide_primary": {
+    "ALP": {
+      "votes": 1738081,
+      "pct": 36.9653
+    },
+    "GRN": {
+      "votes": 455960,
+      "pct": 9.6973
+    },
+    "IND": {
+      "votes": 411682,
+      "pct": 8.7556
+    },
+    "LIB": {
+      "votes": 1259253,
+      "pct": 26.7816
+    },
+    "NAT": {
+      "votes": 403962,
+      "pct": 8.5914
+    },
+    "ONP": {
+      "votes": 84683,
+      "pct": 1.801
+    },
+    "OTH": {
+      "votes": 274950,
+      "pct": 5.8476
+    },
+    "SFF": {
+      "votes": 73359,
+      "pct": 1.5602
+    }
+  },
+  "statewide_tpp": {
+    "alp_pct": 54.8698,
+    "coalition_pct": 45.1302,
+    "method": "derived_classic_seats",
+    "seats_included": 71,
+    "alp_votes": 1766888,
+    "coalition_votes": 1453260,
+    "source_url": null,
+    "note": "Derived by summing NSWEC final 2CP votes in the 71 districts where the final two were Labor and a Liberal/National candidate. Seats with other final pairings are excluded, so this is not an official statewide two-party-preferred figure."
+  },
+  "provenance": {
+    "generated_at": "2026-12-17T05:56:41Z",
+    "generator": "pipeline.fetch_baseline",
+    "pipeline_version": "0.1.0",
+    "git_commit": null,
+    "sources": [
+      {
+        "source_id": "nswec.sg2301.first_preferences.d9928c0e0255",
+        "description": "NSWEC 2023 NSW State Election, Legislative Assembly first preference votes by venue and candidate",
+        "publisher": "NSW Electoral Commission",
+        "url": "https://pastvtr.elections.nsw.gov.au/SG2301/LA/state/SGE%202023%20LA%20Final%20Votes.xlsx",
+        "acquisition": "http",
+        "retrieved_at": "2026-12-17T05:56:32Z",
+        "sha256": "d9928c0e0255effb2ee618648d3aad0bd624f359a9c8ab2a8aa6f07de0ba617c",
+        "raw_path": "data/raw/nswec_2023/first_preferences/20261217T055632Z_d9928c0e0255.xlsx",
+        "http_status": 200,
+        "revision_id": null
+      },
+      {
+        "source_id": "nswec.sg2301.two_candidate_preferred.2f067e7dc318",
+        "description": "NSWEC 2023 NSW State Election, Legislative Assembly final Distribution of Preferences (2CP) by district from Virtual Tally Room",
+        "publisher": "NSW Electoral Commission",
+        "url": "https://pastvtr.elections.nsw.gov.au/SG2301/LA/results",
+        "acquisition": "http",
+        "retrieved_at": "2026-12-17T05:56:33Z",
+        "sha256": "2f067e7dc318581be94c65074a98521c4273a2095ec9cb0e1bfb5fefdbf8bd3f",
+        "raw_path": "data/raw/nswec_2023/two_candidate_preferred/20261217T055633Z_2f067e7dc318.json",
+        "http_status": 200,
+        "revision_id": null
+      }
+    ],
+    "inputs": []
+  }
+}

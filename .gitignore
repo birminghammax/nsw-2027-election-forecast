@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+
+# Python
+__pycache__/
+.venv/
+
+# Environment files (secrets)
+.env*

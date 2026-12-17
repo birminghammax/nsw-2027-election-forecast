@@ -1,0 +1,96 @@
+name: Weekly verified data update
+
+on:
+  schedule:
+    - cron: "0 0 * * 0" # every Sunday 00:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install pipeline dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Validate existing verified data (pre-run)
+        run: python -m pipeline.validate --allow-missing
+
+      - name: Ensure 2023 NSWEC baseline exists
+        run: |
+          if [ ! -f data/verified/baseline_2023.json ]; then
+            python -m pipeline.fetch_baseline
+          else
+            echo "Baseline present; 2023 results are historical and are not re-fetched."
+          fi
+
+      - name: Scrape polls
+        id: polls
+        run: |
+          set +e
+          python -m pipeline.scrape_polls --report "$RUNNER_TEMP/scrape_report.json"
+          code=$?
+          set -e
+          case "$code" in
+            0)  echo "changed=true"  >> "$GITHUB_OUTPUT" ;;
+            10) echo "changed=false" >> "$GITHUB_OUTPUT"
+                echo "::notice::No new verified polls this week; dataset unchanged." ;;
+            *)  echo "::error::Poll scrape failed (exit $code). Last verified dataset preserved; nothing committed."
+                exit "$code" ;;
+          esac
+
+      - name: Recompute projections
+        id: model
+        run: |
+          set +e
+          python -m pipeline.model
+          code=$?
+          set -e
+          case "$code" in
+            0)  echo "changed=true"  >> "$GITHUB_OUTPUT" ;;
+            10) echo "changed=false" >> "$GITHUB_OUTPUT" ;;
+            *)  echo "::error::Model failed (exit $code)."; exit "$code" ;;
+          esac
+
+      - name: Validate schemas and audit trail (post-run)
+        run: python -m pipeline.validate
+
+      - name: Run pipeline tests
+        run: python -m pytest
+
+      - name: Upload scrape report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scrape-report
+          path: ${{ runner.temp }}/scrape_report.json
+          if-no-files-found: ignore
+
+      - name: Commit verified data (only if new verified data exists)
+        run: |
+          git add data/verified data/raw
+          if git diff --cached --quiet; then
+            echo "No verified data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: verified weekly update $(date -u +%Y-%m-%d)"
+          git push

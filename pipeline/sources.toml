@@ -1,0 +1,71 @@
+# Source registry for the NSW 2027 forecast pipeline.
+#
+# HUMAN-IN-THE-LOOP GATE: the pipeline refuses to make a network request to any
+# source whose `confirmed` flag is not `true`. Only flip a flag after you have
+# opened the URL yourself and checked it is the official/original publication.
+#
+# Column names under `.columns` must be copied exactly from the downloaded file.
+# Run `python -m pipeline.fetch_baseline --inspect` to print the real headers.
+
+[http]
+# Wikimedia's User-Agent policy requires a contact.
+user_agent = "NSW2027ElectionForecast/0.1 (https://github.com/birminghammax/nsw-2027-election-forecast)"
+timeout_seconds = 60
+
+# --- 2023 baseline: NSW Electoral Commission (NSWEC), election event SG2301 ---
+[baseline.first_preferences]
+description = "NSWEC 2023 NSW State Election, Legislative Assembly first preference votes by venue and candidate"
+publisher = "NSW Electoral Commission"
+url = "https://pastvtr.elections.nsw.gov.au/SG2301/LA/state/SGE%202023%20LA%20Final%20Votes.xlsx"
+confirmed = true
+format = "xlsx"     # csv | xlsx | zip | nswec_vtr_dop
+zip_member = ""     # file inside the zip when format = "zip" (csv or xlsx)
+sheet = "Data"      # worksheet name when the payload is xlsx
+skip_rows = 0       # rows to skip before the header row
+encoding = "utf-8-sig"
+aggregate_by_candidate = true
+filter_column = "Formal/Informal"
+filter_value = "Formal"
+
+[baseline.first_preferences.columns]
+district = "District"
+candidate = "Candidate Ballot Name"
+party = "Party Name"
+votes = "Final FP Votes"
+
+[baseline.two_candidate_preferred]
+description = "NSWEC 2023 NSW State Election, Legislative Assembly final Distribution of Preferences (2CP) by district from Virtual Tally Room"
+publisher = "NSW Electoral Commission"
+url = "https://pastvtr.elections.nsw.gov.au/SG2301/LA/results"
+confirmed = true
+format = "nswec_vtr_dop"
+zip_member = ""
+sheet = ""
+skip_rows = 0
+encoding = "utf-8-sig"
+
+[baseline.two_candidate_preferred.columns]
+district = "District"
+candidate = "Candidate"
+party = "Party"
+votes = "Final Votes"
+
+# Optional: a *published* statewide 2PP figure with its citation. Leave
+# disabled to derive the baseline from ALP-v-Coalition 2CP seats instead.
+[baseline.statewide_tpp_override]
+enabled = false
+# When enabling, add `alp_pct = <figure exactly as published>` and fill both
+# fields below. No value is pre-filled on purpose.
+url = ""
+description = ""
+
+# --- Opinion polls -----------------------------------------------------------
+# Wikipedia is used only as an index: every accepted row must carry the
+# pollster's / publisher's own citation URL, and the exact Wikipedia revision
+# (oldid) is stored with a raw snapshot and SHA-256 hash.
+[polls.wikipedia]
+description = "Wikipedia compilation of NSW state voting-intention polls since the 2023 election (revision-pinned index of original pollster citations)"
+publisher = "Wikipedia (index) / original pollsters (cited per row)"
+api_url = "https://en.wikipedia.org/w/api.php"
+page_title = "Opinion polling for the 2027 New South Wales state election"
+confirmed = true

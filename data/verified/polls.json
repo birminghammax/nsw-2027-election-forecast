@@ -1,0 +1,798 @@
+{
+  "schema_version": "1.0.0",
+  "polls": [
+    {
+      "poll_id": "6ab29709fed55a3b",
+      "pollster": "Resolve",
+      "fieldwork_start": "2023-05-14",
+      "fieldwork_end": "2023-05-14",
+      "sample_size": 1102,
+      "primary": {
+        "ALP": 44.0,
+        "COALITION": 31.0,
+        "GRN": 9.0,
+        "IND": 10.0,
+        "OTH": 5.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 60.0,
+      "tpp_coalition": 40.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/rise-in-voters-worried-about-skyrocketing-rental-prices-adds-to-minns-cost-of-living-challenge-20230516-p5d8qi.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2023/05/18/resolve-strategic-labor-44-coalition-31-greens-9-in-new-south-wales/",
+        "https://web.archive.org/web/20250720155119/https://www.smh.com.au/politics/nsw/rise-in-voters-worried-about-skyrocketing-rental-prices-adds-to-minns-cost-of-living-challenge-20230516-p5d8qi.html",
+        "https://web.archive.org/web/20240915160223/https://www.pollbludger.net/2023/05/18/resolve-strategic-labor-44-coalition-31-greens-9-in-new-south-wales/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 48
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "81dab8b6cd5d8980",
+      "pollster": "Resolve",
+      "fieldwork_start": "2023-07-16",
+      "fieldwork_end": "2023-07-16",
+      "sample_size": 1012,
+      "primary": {
+        "ALP": 41.0,
+        "COALITION": 32.0,
+        "GRN": 10.0,
+        "IND": 11.0,
+        "OTH": 5.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 58.0,
+      "tpp_coalition": 42.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/majority-still-liked-and-respected-berejiklian-but-one-third-changed-minds-after-corrupt-finding-20230720-p5dpum.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2023/07/23/resolve-strategic-labor-41-coalition-32-greens-10-in-nsw/",
+        "https://web.archive.org/web/20230720190645/https://www.smh.com.au/politics/nsw/majority-still-liked-and-respected-berejiklian-but-one-third-changed-minds-after-corrupt-finding-20230720-p5dpum.html",
+        "https://web.archive.org/web/20240915031542/https://www.pollbludger.net/2023/07/23/resolve-strategic-labor-41-coalition-32-greens-10-in-nsw/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 47
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "380bbdbfd1518f4b",
+      "pollster": "Resolve",
+      "fieldwork_start": "2023-09-10",
+      "fieldwork_end": "2023-09-10",
+      "sample_size": 1019,
+      "primary": {
+        "ALP": 38.0,
+        "COALITION": 36.0,
+        "GRN": 9.0,
+        "IND": 13.0,
+        "OTH": 4.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 54.0,
+      "tpp_coalition": 46.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/honeymoon-over-as-nsw-labor-suffers-hit-to-primary-vote-20230913-p5e4dt.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2023/09/14/resolve-strategic-labor-38-coalition-36-greens-9-in-nsw/",
+        "https://web.archive.org/web/20250827192402/https://www.smh.com.au/politics/nsw/honeymoon-over-as-nsw-labor-suffers-hit-to-primary-vote-20230913-p5e4dt.html",
+        "https://web.archive.org/web/20241111045832/https://www.pollbludger.net/2023/09/14/resolve-strategic-labor-38-coalition-36-greens-9-in-nsw/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 46
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "c428416552731c80",
+      "pollster": "Resolve",
+      "fieldwork_start": "2023-11-11",
+      "fieldwork_end": "2023-11-11",
+      "sample_size": 1100,
+      "primary": {
+        "ALP": 36.0,
+        "COALITION": 32.0,
+        "GRN": 13.0,
+        "IND": 12.0,
+        "OTH": 7.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.0,
+      "tpp_coalition": 43.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/nsw-labor-slides-as-greens-independents-make-ground-20231109-p5eiuo.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2023/11/12/resolve-strategic-labor-36-coalition-32-greens-13-in-new-south-wales/",
+        "https://web.archive.org/web/20240219180436/https://www.smh.com.au/politics/nsw/nsw-labor-slides-as-greens-independents-make-ground-20231109-p5eiuo.html",
+        "https://web.archive.org/web/20241104101541/https://www.pollbludger.net/2023/11/12/resolve-strategic-labor-36-coalition-32-greens-13-in-new-south-wales/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 45
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "0caf03c03345fef7",
+      "pollster": "Resolve",
+      "fieldwork_start": "2024-02-25",
+      "fieldwork_end": "2024-02-25",
+      "sample_size": 1035,
+      "primary": {
+        "ALP": 34.0,
+        "COALITION": 38.0,
+        "GRN": 12.0,
+        "IND": 12.0,
+        "OTH": 5.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 51.5,
+      "tpp_coalition": 48.5,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/nsw-labor-trailing-coalition-for-first-time-in-two-years-20240301-p5f90u.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2024/03/06/resolve-strategic-labor-34-coalition-38-greens-12-in-nsw/",
+        "https://web.archive.org/web/20240525235558/https://www.smh.com.au/politics/nsw/nsw-labor-trailing-coalition-for-first-time-in-two-years-20240301-p5f90u.html",
+        "https://web.archive.org/web/20241214111606/https://www.pollbludger.net/2024/03/06/resolve-strategic-labor-34-coalition-38-greens-12-in-nsw/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 44
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "98dbcf60ea71e6c7",
+      "pollster": "Resolve",
+      "fieldwork_start": "2024-03-21",
+      "fieldwork_end": "2024-04-21",
+      "sample_size": 1000,
+      "primary": {
+        "ALP": 33.0,
+        "COALITION": 36.0,
+        "GRN": 12.0,
+        "IND": 14.0,
+        "OTH": 5.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 52.0,
+      "tpp_coalition": 48.0,
+      "regional_tpp": [],
+      "source_url": "https://www.pollbludger.net/2024/05/03/resolve-strategic-labor-33-coalition-36-greens-12-in-nsw/",
+      "additional_source_urls": [
+        "https://web.archive.org/web/20241205092914/https://www.pollbludger.net/2024/05/03/resolve-strategic-labor-33-coalition-36-greens-12-in-nsw/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 43
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "4bbaf40539f54b0d",
+      "pollster": "Resolve",
+      "fieldwork_start": "2024-06-16",
+      "fieldwork_end": "2024-06-16",
+      "sample_size": 1000,
+      "primary": {
+        "ALP": 32.0,
+        "COALITION": 35.0,
+        "GRN": 11.0,
+        "IND": 15.0,
+        "OTH": 7.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 52.0,
+      "tpp_coalition": 48.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/the-housing-crisis-has-split-sydney-this-is-where-the-voters-have-landed-20240620-p5jneh.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2024/06/20/resolve-strategic-labor-32-coalition-35-greens-11-in-new-south-wales/",
+        "https://web.archive.org/web/20250813142127/https://www.smh.com.au/politics/nsw/the-housing-crisis-has-split-sydney-this-is-where-the-voters-have-landed-20240620-p5jneh.html",
+        "https://web.archive.org/web/20241003150135/https://www.pollbludger.net/2024/06/20/resolve-strategic-labor-32-coalition-35-greens-11-in-new-south-wales/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 41
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "890f697631b3f747",
+      "pollster": "Resolve",
+      "fieldwork_start": "2024-08-11",
+      "fieldwork_end": "2024-08-11",
+      "sample_size": 1000,
+      "primary": {
+        "ALP": 30.0,
+        "COALITION": 38.0,
+        "GRN": 12.0,
+        "IND": 14.0,
+        "OTH": 6.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 49.0,
+      "tpp_coalition": 51.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/nsw-voters-back-rental-reforms-to-stop-unfair-evictions-20240816-p5k30g.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2024/08/19/new-south-wales-resolve-strategic-poll-hornsby-and-epping-by-elections-liberal-council-candidates-fiasco/",
+        "https://web.archive.org/web/20250725080813/https://www.smh.com.au/politics/nsw/nsw-voters-back-rental-reforms-to-stop-unfair-evictions-20240816-p5k30g.html",
+        "https://web.archive.org/web/20250301095352/https://www.pollbludger.net/2024/08/19/new-south-wales-resolve-strategic-poll-hornsby-and-epping-by-elections-liberal-council-candidates-fiasco/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 40
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "bf4a207fbfae43a3",
+      "pollster": "RedBridge/Accent",
+      "fieldwork_start": "2024-11-06",
+      "fieldwork_end": "2024-11-20",
+      "sample_size": 1088,
+      "primary": {
+        "ALP": 37.0,
+        "COALITION": 41.0,
+        "GRN": 9.0,
+        "IND": 13.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 50.5,
+      "tpp_coalition": 49.5,
+      "regional_tpp": [],
+      "source_url": "https://www.dailytelegraph.com.au/news/nsw/albotross-pm-a-huge-drag-on-minns-govt-says-new-poll/news-story/06a3eb970a43ec78d731a20de01d8ee3",
+      "additional_source_urls": [
+        "https://redbridgegroup.com.au/wp-content/uploads/2024/12/NSW-state-vote-intention.pdf",
+        "https://web.archive.org/web/20250219023325/https://redbridgegroup.com.au/wp-content/uploads/2024/12/NSW-state-vote-intention.pdf"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 37
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "bf2aaf8d7ba76cec",
+      "pollster": "Resolve",
+      "fieldwork_start": "2025-07-13",
+      "fieldwork_end": "2025-07-18",
+      "sample_size": 1054,
+      "primary": {
+        "ALP": 38.0,
+        "COALITION": 32.0,
+        "GRN": 13.0,
+        "IND": 8.0,
+        "OTH": 10.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.0,
+      "tpp_coalition": 43.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/how-the-diabolical-federal-election-result-has-hit-the-nsw-liberals-20250722-p5mgz9.html",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/1948276270162420013",
+        "https://web.archive.org/web/20250813192202/https://www.smh.com.au/politics/nsw/how-the-diabolical-federal-election-result-has-hit-the-nsw-liberals-20250722-p5mgz9.html"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 32
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "d81e1205dfc16969",
+      "pollster": "DemosAU/Premier National",
+      "fieldwork_start": "2025-10-17",
+      "fieldwork_end": "2025-10-22",
+      "sample_size": 1016,
+      "primary": {
+        "ALP": 37.0,
+        "COALITION": 30.0,
+        "GRN": 13.0,
+        "OTH": 20.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 59.0,
+      "tpp_coalition": 41.0,
+      "regional_tpp": [],
+      "source_url": "https://demosau.com/news/labor-opens-up-big-lead-in-nsw-poll/",
+      "additional_source_urls": [
+        "https://www.dailytelegraph.com.au/news/nsw/revealed-bombshell-nsw-polling-spells-disaster-for-coalition-as-party-stares-into-the-abyss/news-story/756142c9265060b3ef9a4b00f08b14ad",
+        "https://web.archive.org/web/20251029065133/https://demosau.com/news/labor-opens-up-big-lead-in-nsw-poll/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 30
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "f86ad10f1ed0bd3a",
+      "pollster": "Resolve",
+      "fieldwork_start": "2025-11-09",
+      "fieldwork_end": "2025-11-09",
+      "sample_size": 1145,
+      "primary": {
+        "ALP": 37.0,
+        "COALITION": 28.0,
+        "GRN": 10.0,
+        "IND": 15.0,
+        "OTH": 11.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 58.5,
+      "tpp_coalition": 41.5,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/why-half-of-nsw-voters-don-t-like-either-of-these-men-20251110-p5n90k.html",
+      "additional_source_urls": [
+        "https://x.com/AusPoll6/status/1988030050986586576",
+        "https://web.archive.org/web/20251110191230/https://www.smh.com.au/politics/nsw/why-half-of-nsw-voters-don-t-like-either-of-these-men-20251110-p5n90k.html"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 29
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "09b165c7ddf617e4",
+      "pollster": "Redbridge/Accent",
+      "fieldwork_start": "2025-11-24",
+      "fieldwork_end": "2025-12-08",
+      "sample_size": 1293,
+      "primary": {
+        "ALP": 38.0,
+        "COALITION": 30.0,
+        "GRN": 10.0,
+        "ONP": 4.0,
+        "OTH": 18.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.0,
+      "tpp_coalition": 43.0,
+      "regional_tpp": [],
+      "source_url": "https://www.afr.com/politics/switch-to-kellie-sloane-fails-to-deliver-poll-bump-for-nsw-opposition-20251212-p5nn4s",
+      "additional_source_urls": [],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 27
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "03960bad89c81716",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-01-17",
+      "fieldwork_end": "2026-01-17",
+      "sample_size": 1145,
+      "primary": {
+        "ALP": 37.0,
+        "COALITION": 27.0,
+        "GRN": 10.0,
+        "IND": 11.0,
+        "OTH": 15.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 60.0,
+      "tpp_coalition": 40.0,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/minns-popularity-soars-after-bondi-terror-attack-response-20260121-p5nvp0.html",
+      "additional_source_urls": [
+        "https://www.pollbludger.net/2026/01/22/resolve-strategic-labor-37-coalition-27-greens-10-in-new-south-wales/",
+        "https://web.archive.org/web/20260121181841/https://www.smh.com.au/politics/nsw/minns-popularity-soars-after-bondi-terror-attack-response-20260121-p5nvp0.html",
+        "https://web.archive.org/web/20260521013314/https://www.pollbludger.net/2026/01/22/resolve-strategic-labor-37-coalition-27-greens-10-in-new-south-wales/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 25
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "7eba863393506ed1",
+      "pollster": "Roy Morgan",
+      "fieldwork_start": "2026-02-16",
+      "fieldwork_end": "2026-02-19",
+      "sample_size": 2108,
+      "primary": {
+        "ALP": 34.0,
+        "COALITION": 20.5,
+        "GRN": 10.0,
+        "ONP": 34.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 49.0,
+      "tpp_coalition": 51.0,
+      "regional_tpp": [],
+      "source_url": "https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026",
+      "additional_source_urls": [
+        "https://web.archive.org/web/20260223020908/https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026?utm_medium=email&utm_campaign=MRU%2023%20Feb%202026&utm_content=MRU%2023%20Feb%202026+CID_931953075ad9e7e7aa6119393a3a41ec&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 4,
+        "row_index": 7
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "8e0e58a8075fabec",
+      "pollster": "Roy Morgan",
+      "fieldwork_start": "2026-02-16",
+      "fieldwork_end": "2026-02-19",
+      "sample_size": 2108,
+      "primary": {
+        "ALP": 27.5,
+        "COALITION": 17.0,
+        "GRN": 14.5,
+        "ONP": 26.5
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.5,
+      "tpp_coalition": 42.5,
+      "regional_tpp": [],
+      "source_url": "https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026",
+      "additional_source_urls": [
+        "https://web.archive.org/web/20260223020908/https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026?utm_medium=email&utm_campaign=MRU%2023%20Feb%202026&utm_content=MRU%2023%20Feb%202026+CID_931953075ad9e7e7aa6119393a3a41ec&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 5,
+        "row_index": 7
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "f5e1724fc5d83ed4",
+      "pollster": "Roy Morgan",
+      "fieldwork_start": "2026-02-16",
+      "fieldwork_end": "2026-02-19",
+      "sample_size": 2108,
+      "primary": {
+        "ALP": 25.0,
+        "COALITION": 19.0,
+        "GRN": 12.5,
+        "ONP": 30.0,
+        "IND": 2.5,
+        "OTH": 11.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 54.0,
+      "tpp_coalition": 46.0,
+      "regional_tpp": [],
+      "source_url": "https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026",
+      "additional_source_urls": [
+        "https://web.archive.org/web/20260223020908/https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026?utm_medium=email&utm_campaign=MRU%2023%20Feb%202026&utm_content=MRU%2023%20Feb%202026+CID_931953075ad9e7e7aa6119393a3a41ec&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 21
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "cf4044b348cf0e6b",
+      "pollster": "DemosAU/Premier National",
+      "fieldwork_start": "2026-02-24",
+      "fieldwork_end": "2026-03-04",
+      "sample_size": 1032,
+      "primary": {
+        "ALP": 34.0,
+        "COALITION": 23.0,
+        "GRN": 15.0,
+        "ONP": 21.0,
+        "OTH": 7.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 61.0,
+      "tpp_coalition": 39.0,
+      "regional_tpp": [],
+      "source_url": "https://www.dailytelegraph.com.au/news/nsw/new-poll-coalition-primary-vote-crashes-in-nsw-as-one-nation-support-surges/news-story/1b42bc9dda9d9567f78956b84ec3c288",
+      "additional_source_urls": [],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 20
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "234fbe7984c787a8",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-03-09",
+      "fieldwork_end": "2026-03-14",
+      "sample_size": 1100,
+      "primary": {
+        "ALP": 29.0,
+        "COALITION": 25.0,
+        "GRN": 10.0,
+        "ONP": 23.0,
+        "IND": 8.0,
+        "OTH": 5.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 52.8,
+      "tpp_coalition": 47.2,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/cannibalising-labor-s-vote-one-nation-s-insurgence-into-nsw-20260317-p5ob5g.html",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2034471276551827786",
+        "https://web.archive.org/web/20260318195427/https://www.smh.com.au/politics/nsw/cannibalising-labor-s-vote-one-nation-s-insurgence-into-nsw-20260317-p5ob5g.html"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 19
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "8d617207e4c09da4",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-05-20",
+      "fieldwork_end": "2026-05-20",
+      "sample_size": 1000,
+      "primary": {
+        "ALP": 32.0,
+        "COALITION": 26.0,
+        "GRN": 10.0,
+        "ONP": 22.0,
+        "IND": 6.0,
+        "OTH": 4.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 55.0,
+      "tpp_coalition": 45.0,
+      "regional_tpp": [],
+      "source_url": "https://www.pollbludger.net/2026/05/20/resolve-strategic-labor-32-coalition-26-one-nation-22-greens-10-in-new-south-wales/",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2057069285785395433"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 18
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "0a671a04aba64552",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-07-12",
+      "fieldwork_end": "2026-07-12",
+      "sample_size": 1100,
+      "primary": {
+        "ALP": 29.0,
+        "COALITION": 23.0,
+        "GRN": 11.0,
+        "ONP": 25.0,
+        "IND": 8.0,
+        "OTH": 4.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 55.6,
+      "tpp_coalition": 44.4,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/one-nation-profits-as-nsw-voters-abandon-major-parties-20260716-p60fs1.html",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2079179340932346353"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 15
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "54f38610d8751675",
+      "pollster": "DemosAU/Premier National",
+      "fieldwork_start": "2026-08-19",
+      "fieldwork_end": "2026-08-26",
+      "sample_size": 1028,
+      "primary": {
+        "ALP": 32.0,
+        "COALITION": 25.0,
+        "GRN": 13.0,
+        "ONP": 23.0,
+        "OTH": 7.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.0,
+      "tpp_coalition": 43.0,
+      "regional_tpp": [],
+      "source_url": "https://www.dailytelegraph.com.au/news/nsw/kellie-sloanes-coalition-claws-back-ground-to-overtake-one-nation-in-new-poll/news-story/5f9016c36ed11496913981ee07f8bb4d",
+      "additional_source_urls": [
+        "https://demosau.com/news/labor-steady-as-coalition-wins-back-voters-from-one-nation-in-new-nsw-state-poll/"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 13
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "e2c3457a6f182b3f",
+      "pollster": "DemosAU/Premier National",
+      "fieldwork_start": "2026-11-04",
+      "fieldwork_end": "2026-11-11",
+      "sample_size": 1023,
+      "primary": {
+        "ALP": 30.0,
+        "COALITION": 24.0,
+        "GRN": 15.0,
+        "ONP": 22.0,
+        "OTH": 9.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.0,
+      "tpp_coalition": 43.0,
+      "regional_tpp": [],
+      "source_url": "https://www.dailytelegraph.com.au/news/nsw/majority-think-nsw-heading-in-wrong-direction-as-voter-anger-surges-in-new-poll/news-story/661f6d0b7724ec42319b001b1176f701",
+      "additional_source_urls": [
+        "https://demosau.com/wp-content/uploads/DemosAU/nsw-poll-nov-2026.html"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 10
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "603365d360348569",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-12-06",
+      "fieldwork_end": "2026-12-06",
+      "sample_size": 939,
+      "primary": {
+        "ALP": 29.0,
+        "COALITION": 25.0,
+        "GRN": 10.0,
+        "ONP": 25.0,
+        "IND": 7.0,
+        "OTH": 3.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 53.6,
+      "tpp_coalition": 46.4,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/coalition-one-nation-tied-on-preferences-in-three-horse-race-with-nsw-labor-20261210-p61l38.html",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2130801755516723413"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 7
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "fec4593039a801d1",
+      "pollster": "Newspoll",
+      "fieldwork_start": "2026-11-30",
+      "fieldwork_end": "2026-12-06",
+      "sample_size": 1020,
+      "primary": {
+        "ALP": 33.0,
+        "COALITION": 21.0,
+        "GRN": 12.0,
+        "ONP": 27.0,
+        "IND": 7.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 58.8,
+      "tpp_coalition": 41.2,
+      "regional_tpp": [],
+      "source_url": "https://www.theaustralian.com.au/nation/politics/newspoll-one-nation-hits-record-high-in-nsw-as-chris-minns-labor-face-reelection-fight/news-story/3f1da209f35761af71f5c30a9ca6ed4e",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2129535432266539251"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 8
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "0ee36f202758e949",
+      "pollster": "Roy Morgan",
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "sample_size": 2118,
+      "primary": {
+        "ALP": 32.0,
+        "COALITION": 22.5,
+        "GRN": 16.0,
+        "ONP": 20.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.5,
+      "tpp_coalition": 42.5,
+      "regional_tpp": [],
+      "source_url": "https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026",
+      "additional_source_urls": [
+        "https://web.archive.org/web/20261211063919/https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026?utm_medium=email&utm_campaign=Newsletter&utm_content=Newsletter+CID_f957f622f07b8ea1af85a4613becff21&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 5,
+        "row_index": 3
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "b5001b4cdfd74e29",
+      "pollster": "Roy Morgan",
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "sample_size": 2118,
+      "primary": {
+        "ALP": 26.0,
+        "COALITION": 22.5,
+        "GRN": 13.0,
+        "ONP": 28.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 47.5,
+      "tpp_coalition": 52.5,
+      "regional_tpp": [],
+      "source_url": "https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026",
+      "additional_source_urls": [
+        "https://web.archive.org/web/20261211063919/https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026?utm_medium=email&utm_campaign=Newsletter&utm_content=Newsletter+CID_f957f622f07b8ea1af85a4613becff21&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 4,
+        "row_index": 3
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    }
+  ],
+  "provenance": {
+    "generated_at": "2026-12-17T05:48:48Z",
+    "generator": "pipeline.scrape_polls",
+    "pipeline_version": "0.1.0",
+    "git_commit": null,
+    "sources": [
+      {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "description": "Wikipedia compilation of NSW state voting-intention polls since the 2023 election (revision-pinned index of original pollster citations) (MediaWiki API action=parse snapshot)",
+        "publisher": "Wikipedia (index) / original pollsters (cited per row)",
+        "url": "https://en.wikipedia.org/w/index.php?title=Opinion_polling_for_the_2027_New_South_Wales_state_election&oldid=1391620363",
+        "acquisition": "http",
+        "retrieved_at": "2026-12-17T05:48:48Z",
+        "sha256": "7d6b2dc04fb44d773d65b23b34ba6cab0adf7b3f248b3d36d85fbed30e828147",
+        "raw_path": "data/raw/polls/wikipedia/20261217T054848Z_7d6b2dc04fb4.json",
+        "http_status": 200,
+        "revision_id": 1391620363
+      }
+    ],
+    "inputs": []
+  }
+}
