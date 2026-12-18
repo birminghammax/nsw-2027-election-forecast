@@ -6,6 +6,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2023-05-14",
       "fieldwork_end": "2023-05-14",
+      "publication_date": "2023-05-16",
       "sample_size": 1102,
       "primary": {
         "ALP": 44.0,
@@ -36,6 +37,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2023-07-16",
       "fieldwork_end": "2023-07-16",
+      "publication_date": "2023-07-20",
       "sample_size": 1012,
       "primary": {
         "ALP": 41.0,
@@ -66,6 +68,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2023-09-10",
       "fieldwork_end": "2023-09-10",
+      "publication_date": "2023-09-13",
       "sample_size": 1019,
       "primary": {
         "ALP": 38.0,
@@ -92,40 +95,11 @@
       "first_seen_at": "2026-12-17T05:48:48Z"
     },
     {
-      "poll_id": "c428416552731c80",
-      "pollster": "Resolve",
-      "fieldwork_start": "2023-11-11",
-      "fieldwork_end": "2023-11-11",
-      "sample_size": 1100,
-      "primary": {
-        "ALP": 36.0,
-        "COALITION": 32.0,
-        "GRN": 13.0,
-        "IND": 12.0,
-        "OTH": 7.0
-      },
-      "coalition_primary_derived": false,
-      "tpp_alp": 57.0,
-      "tpp_coalition": 43.0,
-      "regional_tpp": [],
-      "source_url": "https://www.smh.com.au/politics/nsw/nsw-labor-slides-as-greens-independents-make-ground-20231109-p5eiuo.html",
-      "additional_source_urls": [
-        "https://www.pollbludger.net/2023/11/12/resolve-strategic-labor-36-coalition-32-greens-13-in-new-south-wales/",
-        "https://web.archive.org/web/20240219180436/https://www.smh.com.au/politics/nsw/nsw-labor-slides-as-greens-independents-make-ground-20231109-p5eiuo.html",
-        "https://web.archive.org/web/20241104101541/https://www.pollbludger.net/2023/11/12/resolve-strategic-labor-36-coalition-32-greens-13-in-new-south-wales/"
-      ],
-      "aggregator": {
-        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
-        "table_index": 0,
-        "row_index": 45
-      },
-      "first_seen_at": "2026-12-17T05:48:48Z"
-    },
-    {
       "poll_id": "0caf03c03345fef7",
       "pollster": "Resolve",
       "fieldwork_start": "2024-02-25",
       "fieldwork_end": "2024-02-25",
+      "publication_date": "2024-03-01",
       "sample_size": 1035,
       "primary": {
         "ALP": 34.0,
@@ -156,6 +130,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2024-03-21",
       "fieldwork_end": "2024-04-21",
+      "publication_date": "2024-05-03",
       "sample_size": 1000,
       "primary": {
         "ALP": 33.0,
@@ -184,6 +159,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2024-06-16",
       "fieldwork_end": "2024-06-16",
+      "publication_date": "2024-06-20",
       "sample_size": 1000,
       "primary": {
         "ALP": 32.0,
@@ -214,6 +190,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2024-08-11",
       "fieldwork_end": "2024-08-11",
+      "publication_date": "2024-08-16",
       "sample_size": 1000,
       "primary": {
         "ALP": 30.0,
@@ -244,6 +221,7 @@
       "pollster": "RedBridge/Accent",
       "fieldwork_start": "2024-11-06",
       "fieldwork_end": "2024-11-20",
+      "publication_date": null,
       "sample_size": 1088,
       "primary": {
         "ALP": 37.0,
@@ -272,6 +250,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2025-07-13",
       "fieldwork_end": "2025-07-18",
+      "publication_date": "2025-07-22",
       "sample_size": 1054,
       "primary": {
         "ALP": 38.0,
@@ -301,6 +280,7 @@
       "pollster": "DemosAU/Premier National",
       "fieldwork_start": "2025-10-17",
       "fieldwork_end": "2025-10-22",
+      "publication_date": null,
       "sample_size": 1016,
       "primary": {
         "ALP": 37.0,
@@ -329,6 +309,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2025-11-09",
       "fieldwork_end": "2025-11-09",
+      "publication_date": "2025-11-10",
       "sample_size": 1145,
       "primary": {
         "ALP": 37.0,
@@ -358,6 +339,7 @@
       "pollster": "Redbridge/Accent",
       "fieldwork_start": "2025-11-24",
       "fieldwork_end": "2025-12-08",
+      "publication_date": "2025-12-12",
       "sample_size": 1293,
       "primary": {
         "ALP": 38.0,
@@ -384,6 +366,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2026-01-17",
       "fieldwork_end": "2026-01-17",
+      "publication_date": "2026-01-21",
       "sample_size": 1145,
       "primary": {
         "ALP": 37.0,
@@ -410,64 +393,11 @@
       "first_seen_at": "2026-12-17T05:48:48Z"
     },
     {
-      "poll_id": "7eba863393506ed1",
-      "pollster": "Roy Morgan",
-      "fieldwork_start": "2026-02-16",
-      "fieldwork_end": "2026-02-19",
-      "sample_size": 2108,
-      "primary": {
-        "ALP": 34.0,
-        "COALITION": 20.5,
-        "GRN": 10.0,
-        "ONP": 34.0
-      },
-      "coalition_primary_derived": false,
-      "tpp_alp": 49.0,
-      "tpp_coalition": 51.0,
-      "regional_tpp": [],
-      "source_url": "https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026",
-      "additional_source_urls": [
-        "https://web.archive.org/web/20260223020908/https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026?utm_medium=email&utm_campaign=MRU%2023%20Feb%202026&utm_content=MRU%2023%20Feb%202026+CID_931953075ad9e7e7aa6119393a3a41ec&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
-      ],
-      "aggregator": {
-        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
-        "table_index": 4,
-        "row_index": 7
-      },
-      "first_seen_at": "2026-12-17T05:48:48Z"
-    },
-    {
-      "poll_id": "8e0e58a8075fabec",
-      "pollster": "Roy Morgan",
-      "fieldwork_start": "2026-02-16",
-      "fieldwork_end": "2026-02-19",
-      "sample_size": 2108,
-      "primary": {
-        "ALP": 27.5,
-        "COALITION": 17.0,
-        "GRN": 14.5,
-        "ONP": 26.5
-      },
-      "coalition_primary_derived": false,
-      "tpp_alp": 57.5,
-      "tpp_coalition": 42.5,
-      "regional_tpp": [],
-      "source_url": "https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026",
-      "additional_source_urls": [
-        "https://web.archive.org/web/20260223020908/https://www.roymorgan.com/findings/10143-new-south-wales-state-voting-intention-february-2026?utm_medium=email&utm_campaign=MRU%2023%20Feb%202026&utm_content=MRU%2023%20Feb%202026+CID_931953075ad9e7e7aa6119393a3a41ec&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
-      ],
-      "aggregator": {
-        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
-        "table_index": 5,
-        "row_index": 7
-      },
-      "first_seen_at": "2026-12-17T05:48:48Z"
-    },
-    {
       "poll_id": "f5e1724fc5d83ed4",
       "pollster": "Roy Morgan",
       "fieldwork_start": "2026-02-16",
       "fieldwork_end": "2026-02-19",
+      "publication_date": null,
       "sample_size": 2108,
       "primary": {
         "ALP": 25.0,
@@ -497,6 +427,7 @@
       "pollster": "DemosAU/Premier National",
       "fieldwork_start": "2026-02-24",
       "fieldwork_end": "2026-03-04",
+      "publication_date": null,
       "sample_size": 1032,
       "primary": {
         "ALP": 34.0,
@@ -523,6 +454,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2026-03-09",
       "fieldwork_end": "2026-03-14",
+      "publication_date": "2026-03-17",
       "sample_size": 1100,
       "primary": {
         "ALP": 29.0,
@@ -553,6 +485,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2026-05-20",
       "fieldwork_end": "2026-05-20",
+      "publication_date": "2026-05-20",
       "sample_size": 1000,
       "primary": {
         "ALP": 32.0,
@@ -578,10 +511,41 @@
       "first_seen_at": "2026-12-17T05:48:48Z"
     },
     {
+      "poll_id": "3ed5b2498a9f8e49",
+      "pollster": "DemosAU/Premier National",
+      "fieldwork_start": "2026-06-15",
+      "fieldwork_end": "2026-06-18",
+      "publication_date": null,
+      "sample_size": 1038,
+      "primary": {
+        "ALP": 32.0,
+        "COALITION": 20.0,
+        "GRN": 13.0,
+        "ONP": 27.0,
+        "OTH": 8.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 59.7,
+      "tpp_coalition": 40.3,
+      "regional_tpp": [],
+      "source_url": "https://www.dailytelegraph.com.au/news/nsw/demosaupremiernational-poll-predicts-a-coalition-bloodbath-in-2027-nsw-state-election/news-story/caaba014e637984bedb74ad8622d2f23",
+      "additional_source_urls": [
+        "https://demosau.com/news/one-nation-overtakes-coalition-to-move-into-second-place-in-nsw-new-poll/",
+        "https://x.com/kevinbonham/status/2069358028567232892"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 16
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
       "poll_id": "0a671a04aba64552",
       "pollster": "Resolve",
       "fieldwork_start": "2026-07-12",
       "fieldwork_end": "2026-07-12",
+      "publication_date": "2026-07-16",
       "sample_size": 1100,
       "primary": {
         "ALP": 29.0,
@@ -611,6 +575,7 @@
       "pollster": "DemosAU/Premier National",
       "fieldwork_start": "2026-08-19",
       "fieldwork_end": "2026-08-26",
+      "publication_date": null,
       "sample_size": 1028,
       "primary": {
         "ALP": 32.0,
@@ -635,10 +600,71 @@
       "first_seen_at": "2026-12-17T05:48:48Z"
     },
     {
+      "poll_id": "7d9e726034f880c9",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-08-09",
+      "fieldwork_end": "2026-09-12",
+      "publication_date": "2026-09-18",
+      "sample_size": 1650,
+      "primary": {
+        "ALP": 29.0,
+        "COALITION": 24.0,
+        "GRN": 11.0,
+        "ONP": 25.0,
+        "IND": 5.0,
+        "OTH": 5.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 55.2,
+      "tpp_coalition": 44.8,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/voters-deliver-verdict-on-guns-as-political-division-widens-20260918-p60y9d.html",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2100702025214558295"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 12
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
+      "poll_id": "579c18e43fd06d46",
+      "pollster": "Resolve",
+      "fieldwork_start": "2026-10-06",
+      "fieldwork_end": "2026-11-07",
+      "publication_date": "2026-11-13",
+      "sample_size": 1100,
+      "primary": {
+        "ALP": 30.0,
+        "COALITION": 23.0,
+        "GRN": 13.0,
+        "ONP": 26.0,
+        "IND": 5.0,
+        "OTH": 3.0
+      },
+      "coalition_primary_derived": false,
+      "tpp_alp": 57.4,
+      "tpp_coalition": 42.6,
+      "regional_tpp": [],
+      "source_url": "https://www.smh.com.au/politics/nsw/the-key-issues-giving-minns-an-edge-four-months-out-from-election-20261113-p61diu.html",
+      "additional_source_urls": [
+        "https://x.com/kevinbonham/status/2121215834836381937"
+      ],
+      "aggregator": {
+        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
+        "table_index": 0,
+        "row_index": 11
+      },
+      "first_seen_at": "2026-12-17T05:48:48Z"
+    },
+    {
       "poll_id": "e2c3457a6f182b3f",
       "pollster": "DemosAU/Premier National",
       "fieldwork_start": "2026-11-04",
       "fieldwork_end": "2026-11-11",
+      "publication_date": null,
       "sample_size": 1023,
       "primary": {
         "ALP": 30.0,
@@ -667,6 +693,7 @@
       "pollster": "Resolve",
       "fieldwork_start": "2026-12-06",
       "fieldwork_end": "2026-12-06",
+      "publication_date": "2026-12-10",
       "sample_size": 939,
       "primary": {
         "ALP": 29.0,
@@ -696,6 +723,7 @@
       "pollster": "Newspoll",
       "fieldwork_start": "2026-11-30",
       "fieldwork_end": "2026-12-06",
+      "publication_date": null,
       "sample_size": 1020,
       "primary": {
         "ALP": 33.0,
@@ -720,20 +748,22 @@
       "first_seen_at": "2026-12-17T05:48:48Z"
     },
     {
-      "poll_id": "0ee36f202758e949",
+      "poll_id": "cf118469ca260200",
       "pollster": "Roy Morgan",
       "fieldwork_start": "2026-12-08",
       "fieldwork_end": "2026-12-09",
+      "publication_date": null,
       "sample_size": 2118,
       "primary": {
-        "ALP": 32.0,
+        "ALP": 29.0,
         "COALITION": 22.5,
-        "GRN": 16.0,
-        "ONP": 20.0
+        "GRN": 14.5,
+        "ONP": 23.0,
+        "OTH": 11.0
       },
       "coalition_primary_derived": false,
-      "tpp_alp": 57.5,
-      "tpp_coalition": 42.5,
+      "tpp_alp": 52.5,
+      "tpp_coalition": 47.5,
       "regional_tpp": [],
       "source_url": "https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026",
       "additional_source_urls": [
@@ -741,41 +771,14 @@
       ],
       "aggregator": {
         "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
-        "table_index": 5,
-        "row_index": 3
-      },
-      "first_seen_at": "2026-12-17T05:48:48Z"
-    },
-    {
-      "poll_id": "b5001b4cdfd74e29",
-      "pollster": "Roy Morgan",
-      "fieldwork_start": "2026-12-08",
-      "fieldwork_end": "2026-12-09",
-      "sample_size": 2118,
-      "primary": {
-        "ALP": 26.0,
-        "COALITION": 22.5,
-        "GRN": 13.0,
-        "ONP": 28.0
-      },
-      "coalition_primary_derived": false,
-      "tpp_alp": 47.5,
-      "tpp_coalition": 52.5,
-      "regional_tpp": [],
-      "source_url": "https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026",
-      "additional_source_urls": [
-        "https://web.archive.org/web/20261211063919/https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026?utm_medium=email&utm_campaign=Newsletter&utm_content=Newsletter+CID_f957f622f07b8ea1af85a4613becff21&utm_source=Market%20Research%20Update&utm_term=Read%20Full%20Article"
-      ],
-      "aggregator": {
-        "source_id": "wikipedia.rev1391620363.7d6b2dc04fb4",
-        "table_index": 4,
+        "table_index": 0,
         "row_index": 3
       },
       "first_seen_at": "2026-12-17T05:48:48Z"
     }
   ],
   "provenance": {
-    "generated_at": "2026-12-17T05:48:48Z",
+    "generated_at": "2026-12-18T02:46:13Z",
     "generator": "pipeline.scrape_polls",
     "pipeline_version": "0.1.0",
     "git_commit": null,

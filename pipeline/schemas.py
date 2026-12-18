@@ -295,6 +295,7 @@ class Poll(_Model):
     pollster: str = Field(min_length=2)
     fieldwork_start: date
     fieldwork_end: date
+    publication_date: date | None = None
     sample_size: int = Field(ge=100)
     primary: dict[Party, Pct]
     coalition_primary_derived: bool
@@ -329,6 +330,8 @@ class Poll(_Model):
             raise ValueError("poll fieldwork must start after the 2023 election")
         if self.fieldwork_end > datetime.now(timezone.utc).date():
             raise ValueError("fieldwork_end is in the future")
+        if self.publication_date is not None and self.fieldwork_end > self.publication_date:
+            raise ValueError("fieldwork_end is after publication_date")
         if abs(self.tpp_alp + self.tpp_coalition - 100) > 1.0:
             raise ValueError("2PP must sum to 100 (±1 rounding)")
         if Party.ALP not in self.primary or Party.COALITION not in self.primary:
@@ -357,6 +360,9 @@ class PollsFile(_Model):
         ids = [p.poll_id for p in self.polls]
         if len(ids) != len(set(ids)):
             raise ValueError("duplicate poll_id")
+        releases = [(pollster_key(p.pollster), p.fieldwork_end, p.sample_size) for p in self.polls]
+        if len(releases) != len(set(releases)):
+            raise ValueError("duplicate poll release (pollster, fieldwork_end, sample_size)")
         order = [(p.fieldwork_end, p.poll_id) for p in self.polls]
         if order != sorted(order):
             raise ValueError("polls must be sorted by (fieldwork_end, poll_id)")
@@ -389,6 +395,9 @@ class SeatChange(_Model):
     kind: Literal["by_election", "party_change"]
     new_holder_name: str = Field(min_length=2)
     new_holder_party: Party
+    by_election_margin_pct: float | None = Field(default=None, ge=0.0, le=50.0)
+    by_election_primary: dict[Party, Pct] | None = None
+    note: str | None = None
     source_url: HttpUrl
 
     @field_validator("new_holder_party")
@@ -414,8 +423,26 @@ class ModelParameters(_Model):
     sample_size_reference: int = Field(gt=0)
     sample_size_cap: int = Field(gt=0)
     pollster_repeat_weighting: Literal["inverse_sqrt_count"]
-    swing_method: Literal["uniform", "regional"]
+    swing_method: Literal["uniform", "regional", "primary_preference_flow"]
     tie_rule: Literal["retain_current_holder"]
+    preference_flows: dict[str, dict[str, float]] = Field(default_factory=dict)
+
+
+class PrimaryAggregate(_Model):
+    as_of: date
+    alp_pct: Pct
+    coalition_pct: Pct
+    grn_pct: Pct
+    onp_pct: Pct
+    oth_pct: Pct
+    n_polls: int = Field(ge=1)
+
+    @model_validator(mode="after")
+    def _sum_100(self) -> PrimaryAggregate:
+        total = self.alp_pct + self.coalition_pct + self.grn_pct + self.onp_pct + self.oth_pct
+        if abs(total - 100.0) > 0.1:
+            raise ValueError(f"primary aggregate must sum to 100.0% (±0.1%), got {total:.4f}%")
+        return self
 
 
 class PollWeight(_Model):
@@ -447,6 +474,7 @@ class SwingSummary(_Model):
     baseline_method: Literal["derived_classic_seats", "published_figure"]
     statewide_swing_to_alp: float
     regional_swing_to_alp: dict[str, float] = Field(default_factory=dict)
+    primary_swing: dict[Party, float] = Field(default_factory=dict)
 
 
 class SeatProjection(_Model):
@@ -458,14 +486,19 @@ class SeatProjection(_Model):
     margin_2023_pct: float
     current_holder_party: Party
     current_holder_name: str
+    holder_role: str | None = None
     holder_change_source: HttpUrl | None
     alp_tcp_2023: Pct | None
-    swing_basis: Literal["statewide", "regional", "none"]
+    swing_basis: Literal["statewide", "regional", "primary_2cp", "none"]
     applied_swing_to_alp: float | None
     alp_tcp_projected: Pct | None
+    projected_tcp_pair: str
+    projected_runner_up: Party
     projected_winner: Party
-    projected_margin_pct: float | None
-    method: Literal["swing_applied", "retained_non_classic"]
+    projected_winner_tcp_pct: Pct
+    projected_margin_pct: float
+    projected_primaries: dict[Party, Pct] = Field(default_factory=dict)
+    method: Literal["swing_applied", "primary_preference_flow", "retained_non_classic"]
     projected_change: bool
 
 
@@ -494,6 +527,7 @@ class Predictions(_Model):
     total_seats: Literal[93]
     majority_threshold: Literal[47]
     aggregate: TppAggregate
+    primary_aggregate: PrimaryAggregate
     swing: SwingSummary
     seat_totals: dict[Party, int]
     bloc_totals: dict[Bloc, int]

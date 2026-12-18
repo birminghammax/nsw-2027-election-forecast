@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "changes": [
+    {
+      "district": "Northern Tablelands",
+      "effective_date": "2024-06-22",
+      "kind": "by_election",
+      "new_holder_name": "MOYLAN Brendan",
+      "new_holder_party": "NAT",
+      "note": "2024 Northern Tablelands state by-election following resignation of Adam Marshall (NAT hold).",
+      "source_url": "https://elections.nsw.gov.au/elections/state-government-elections/2024-northern-tablelands-state-by-election"
+    },
+    {
+      "district": "Epping",
+      "effective_date": "2024-10-19",
+      "kind": "by_election",
+      "new_holder_name": "TUDEHOPE Monica",
+      "new_holder_party": "LIB",
+      "note": "2024 Epping state by-election following resignation of Dominic Perrottet (LIB hold).",
+      "source_url": "https://elections.nsw.gov.au/elections/state-government-elections/2024-epping-state-by-election"
+    },
+    {
+      "district": "Hornsby",
+      "effective_date": "2024-10-19",
+      "kind": "by_election",
+      "new_holder_name": "WALLACE James",
+      "new_holder_party": "LIB",
+      "note": "2024 Hornsby state by-election following resignation of Matt Kean (LIB hold).",
+      "source_url": "https://elections.nsw.gov.au/elections/state-government-elections/2024-hornsby-state-by-election"
+    },
+    {
+      "district": "Pittwater",
+      "effective_date": "2024-10-19",
+      "kind": "by_election",
+      "new_holder_name": "SCRUBY Jacqui",
+      "new_holder_party": "IND",
+      "note": "2024 Pittwater state by-election following resignation of Rory Amon (IND gain from LIB).",
+      "source_url": "https://elections.nsw.gov.au/elections/state-government-elections/2024-pittwater-state-by-election"
+    },
+    {
+      "district": "Port Macquarie",
+      "effective_date": "2025-03-15",
+      "kind": "by_election",
+      "new_holder_name": "DWYER Robert",
+      "new_holder_party": "LIB",
+      "by_election_margin_pct": 3.5,
+      "note": "2025 Port Macquarie state by-election following resignation of Leslie Williams (LIB hold vs NAT 53.5%-46.5%).",
+      "source_url": "https://elections.nsw.gov.au/elections/state-government-elections/2025-port-macquarie-state-by-election"
+    },
+    {
+      "district": "Kiama",
+      "effective_date": "2025-09-13",
+      "kind": "by_election",
+      "new_holder_name": "McINERNEY Katelin",
+      "new_holder_party": "ALP",
+      "by_election_margin_pct": 10.19,
+      "by_election_primary": {
+        "ALP": 37.32,
+        "LIB": 26.51,
+        "IND": 13.91,
+        "GRN": 8.17,
+        "SFF": 5.1,
+        "OTH": 8.99
+      },
+      "note": "2025 Kiama state by-election following resignation of Gareth Ward (ALP gain from IND, 2CP ALP 60.19% vs LIB 39.81%).",
+      "source_url": "https://elections.nsw.gov.au/elections/state-government-elections/2025-kiama-state-by-election"
+    }
+  ],
+  "provenance": {
+    "curated_by": "pipeline.curated_seat_changes",
+    "curated_at": "2026-12-18T00:00:00Z",
+    "sources": [
+      "https://elections.nsw.gov.au/elections/state-government-elections/2024-northern-tablelands-state-by-election",
+      "https://elections.nsw.gov.au/elections/state-government-elections/2024-epping-state-by-election",
+      "https://elections.nsw.gov.au/elections/state-government-elections/2024-hornsby-state-by-election",
+      "https://elections.nsw.gov.au/elections/state-government-elections/2024-pittwater-state-by-election",
+      "https://elections.nsw.gov.au/elections/state-government-elections/2025-port-macquarie-state-by-election",
+      "https://elections.nsw.gov.au/elections/state-government-elections/2025-kiama-state-by-election"
+    ]
+  }
+}
