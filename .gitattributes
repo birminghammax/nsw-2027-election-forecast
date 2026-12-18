@@ -1,0 +1,4 @@
+# Preserve exact bytes for verified datasets and raw snapshots across Windows/Linux
+# so SHA-256 provenance checks in pipeline/validate.py are deterministic.
+data/verified/*.json text eol=lf
+data/raw/** binary

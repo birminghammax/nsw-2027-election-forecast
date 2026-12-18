@@ -3209,10 +3209,10 @@
     "Statewide 2023 baseline 2PP is derived classic seats: Derived by summing NSWEC final 2CP votes in the 71 districts where the final two were Labor and a Liberal/National candidate. Seats with other final pairings are excluded, so this is not an official statewide two-party-preferred figure."
   ],
   "provenance": {
-    "generated_at": "2026-12-18T02:49:35Z",
+    "generated_at": "2026-12-18T04:01:32Z",
     "generator": "pipeline.model",
     "pipeline_version": "0.1.0",
-    "git_commit": null,
+    "git_commit": "8284ddb806627c0d343cec75190cd49d261f82f5",
     "sources": [
       {
         "source_id": "nswec.sg2301.first_preferences.d9928c0e0255",
@@ -3254,7 +3254,7 @@
     "inputs": [
       {
         "path": "data/verified/baseline_2023.json",
-        "sha256": "2e15bc0fb2d8f28ef724e17dd4f2a67c76c9ca3ad2aa6ee21135f5b92456ba8a"
+        "sha256": "fa5dbc20a27cde2955727d7860b7312181e31d1e83f78dde01ac55f777fc9439"
       },
       {
         "path": "data/verified/polls.json",
